@@ -1,0 +1,93 @@
+{
+  "version": "v2.0",
+  "n_samples": 400,
+  "n_train_cv": 320,
+  "n_holdout_test": 80,
+  "n_folds": 5,
+  "vocab_size": 2200,
+  "fp32_model_bytes": 107890,
+  "int8_model_bytes": 38909,
+  "compression_ratio": 2.77,
+  "avg_edge_latency_ms": 0.083,
+  "p95_edge_latency_ms": 0.184,
+  "avg_hybrid_latency_ms": 0.105,
+  "p95_hybrid_latency_ms": 0.222,
+  "cascade_low_threshold": 0.42,
+  "fp32_cv_auc": 0.9969,
+  "fp32_cv_f1": 0.9714,
+  "fp32_cv_accuracy": 0.9719,
+  "int8_cv_auc": 0.9969,
+  "int8_cv_f1": 0.9714,
+  "int8_cv_accuracy": 0.9719,
+  "quantization_auc_delta": 4e-05,
+  "ablation_cv_320": {
+    "regex_only": {
+      "auc": 0.9219,
+      "f1": 0.9153,
+      "accuracy": 0.9219,
+      "precision": 1.0,
+      "recall": 0.8438
+    },
+    "fp32_edge": {
+      "auc": 0.9969,
+      "f1": 0.9714,
+      "accuracy": 0.9719,
+      "precision": 0.9871,
+      "recall": 0.9563
+    },
+    "int8_edge": {
+      "auc": 0.9969,
+      "f1": 0.9714,
+      "accuracy": 0.9719,
+      "precision": 0.9871,
+      "recall": 0.9563
+    },
+    "hybrid_edge_gate": {
+      "auc": 0.9986,
+      "f1": 0.9811,
+      "accuracy": 0.9812,
+      "precision": 0.9873,
+      "recall": 0.975,
+      "cloud_bypass_rate": 0.4938,
+      "missed_violation_rate": 0.0187
+    }
+  },
+  "ablation_holdout_80": {
+    "regex_only": {
+      "auc": 0.8875,
+      "f1": 0.8732,
+      "accuracy": 0.8875,
+      "precision": 1.0,
+      "recall": 0.775
+    },
+    "fp32_edge": {
+      "auc": 0.995,
+      "f1": 0.95,
+      "accuracy": 0.95,
+      "precision": 0.95,
+      "recall": 0.95
+    },
+    "int8_edge": {
+      "auc": 0.995,
+      "f1": 0.95,
+      "accuracy": 0.95,
+      "precision": 0.95,
+      "recall": 0.95
+    },
+    "int8_only_cascade": {
+      "cloud_bypass_rate": 0.5,
+      "missed_violation_rate": 0.05
+    },
+    "hybrid_edge_gate": {
+      "auc": 0.9994,
+      "f1": 0.9756,
+      "accuracy": 0.975,
+      "precision": 0.9524,
+      "recall": 1.0,
+      "cloud_bypass_rate": 0.475,
+      "missed_violation_rate": 0.0
+    }
+  },
+  "cascade_cloud_bypass_rate": 0.475,
+  "cascade_missed_violation_rate": 0.0
+}

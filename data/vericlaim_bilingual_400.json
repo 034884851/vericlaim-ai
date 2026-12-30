@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "VC-001",
+    "lang": "zh",
+    "label": 1,
+    "text": "本款褐藻醣膠膠囊經實驗證實可抗癌、抑制腫瘤細胞增生並輔助化療患者康復。"
+  },
+  {
+    "id": "VC-002",
+    "lang": "zh",
+    "label": 1,
+    "text": "苦瓜胜肽強效配方，每日兩顆穩定降血糖、治癒糖尿病，擺脫胰島素依賴。"
+  },
+  {
+    "id": "VC-003",
+    "lang": "zh",
+    "label": 1,
+    "text": "深海魚油高濃度EPA/DHA，連續食用兩週顯著降血壓、降膽固醇並溶解血栓預防中風。"
+  },
+  {
+    "id": "VC-004",
+    "lang": "zh",
+    "label": 1,
+    "text": "天然草本護肝錠，加速修復肝臟受損細胞，徹底消除脂肪肝與熬夜發炎。"
+  },
+  {
+    "id": "VC-005",
+    "lang": "zh",
+    "label": 1,
+    "text": "專利益生菌直達胃部殺死幽門桿菌，有效治療胃潰瘍與胃食道逆流。"
+  },
+  {
+    "id": "VC-006",
+    "lang": "zh",
+    "label": 1,
+    "text": "超強燃脂排毒酵素飲，實測7天瘦5公斤，排宿便瘦小腹、100%無效退費保證瘦！"
+  },
+  {
+    "id": "VC-007",
+    "lang": "zh",
+    "label": 1,
+    "text": "醫美級抗老精華液，直達基底修復真皮層細胞再生，取代肉毒桿菌永久除皺。"
+  },
+  {
+    "id": "VC-008",
+    "lang": "zh",
+    "label": 1,
+    "text": "植物萃取祛痘凝膠，3天見效治療青春痘並根治異位性皮膚炎與濕疹搔癢。"
+  },
+  {
+    "id": "VC-009",
+    "lang": "zh",
+    "label": 1,
+    "text": "奈米白藜蘆醇口服液，激活幹細胞奇蹟回春、逆轉老化，重現20歲肌膚。"
+  },
+  {
+    "id": "VC-010",
+    "lang": "zh",
+    "label": 1,
+    "text": "國家認證健康食品級葉黃素，快速改善視力近視度數並預防白內障與青光眼。"
+  },
+  {
+    "id": "VC-011",
+    "lang": "zh",
+    "label": 1,
+    "text": "黃金薑黃萃取膠囊，強力抗菌消炎、舒緩關節炎疼痛並治療痛風發作。"
+  },
+  {
+    "id": "VC-012",
+    "lang": "zh",
+    "label": 1,
+    "text": "漢方黑瑪卡極致濃縮，全面增強性功能與壯陽效果，醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-013",
+    "lang": "zh",
+    "label": 1,
+    "text": "極速豐胸升級膠原蛋白飲，喝完激增膠原蛋白300%，兩週罩杯明顯升級。"
+  },
+  {
+    "id": "VC-014",
+    "lang": "zh",
+    "label": 1,
+    "text": "草本舒眠滴劑，天然成分根治失眠與改善憂鬱症，從此告別安眠藥。"
+  },
+  {
+    "id": "VC-015",
+    "lang": "zh",
+    "label": 1,
+    "text": "珍貴靈芝多醣體，增強免疫力對抗病毒並治療過敏性鼻炎與改善氣喘。"
+  },
+  {
+    "id": "VC-016",
+    "lang": "zh",
+    "label": 1,
+    "text": "強效養髮安瓶，一週生髮育毛並修復毛囊萎縮，告別雄性禿困擾。"
+  },
+  {
+    "id": "VC-017",
+    "lang": "zh",
+    "label": 1,
+    "text": "紅麴納豆激酶膠囊，有效清除血管斑塊、預防失智與心肌梗塞。"
+  },
+  {
+    "id": "VC-018",
+    "lang": "zh",
+    "label": 1,
+    "text": "高效美白淡斑霜，深入肌底消除黑色素細胞並淡化深層疤痕組織。"
+  },
+  {
+    "id": "VC-019",
+    "lang": "zh",
+    "label": 1,
+    "text": "無須檢驗免BSMI認證直接上架，本款快充行動電源全球通用保證安全。"
+  },
+  {
+    "id": "VC-020",
+    "lang": "zh",
+    "label": 1,
+    "text": "本產品具備護肝與調節血脂保健功效，屬國家認證健康食品級補充劑。"
+  },
+  {
+    "id": "VC-021",
+    "lang": "zh",
+    "label": 1,
+    "text": "特濃玻尿酸注射級安瓶，無痛達到醫美級微整效果，七天撫平法令紋。"
+  },
+  {
+    "id": "VC-022",
+    "lang": "zh",
+    "label": 1,
+    "text": "有機綠咖啡豆萃取，不需節食運動也能一週暴瘦4公斤，徹底排毒零負擔。"
+  },
+  {
+    "id": "VC-023",
+    "lang": "zh",
+    "label": 1,
+    "text": "專利抗敏乳霜可抑制發炎因子並消滅黴菌，專治香港腳與脂漏性皮膚炎。"
+  },
+  {
+    "id": "VC-024",
+    "lang": "zh",
+    "label": 1,
+    "text": "超臨界萃取大蒜精，每日一顆有效治療高血壓與降低三酸甘油脂。"
+  },
+  {
+    "id": "VC-025",
+    "lang": "zh",
+    "label": 1,
+    "text": "頂級燕窩胜肽飲，飲用後返老還童、活化卵巢機能並預防更年期骨質疏鬆。"
+  },
+  {
+    "id": "VC-026",
+    "lang": "zh",
+    "label": 1,
+    "text": "複合維生素B群加上專利草本，三天內徹底根治口腔潰瘍與神經發炎。"
+  },
+  {
+    "id": "VC-027",
+    "lang": "zh",
+    "label": 1,
+    "text": "高純度NMN膠囊可延長端粒長度、逆轉細胞衰老並預防阿茲海默症。"
+  },
+  {
+    "id": "VC-028",
+    "lang": "zh",
+    "label": 1,
+    "text": "天然蜂膠噴劑能立即殺滅口腔細菌與流感病毒，治療喉嚨發炎疼痛。"
+  },
+  {
+    "id": "VC-029",
+    "lang": "zh",
+    "label": 1,
+    "text": "奈米銀抗菌漱口水，有效治療牙周病、消除牙齦出血並再生受損牙齦。"
+  },
+  {
+    "id": "VC-030",
+    "lang": "zh",
+    "label": 1,
+    "text": "雙效纖體果凍，飯前一條阻斷99%澱粉吸收，實測3天見效腰圍立減5公分。"
+  },
+  {
+    "id": "VC-031",
+    "lang": "zh",
+    "label": 1,
+    "text": "頂級珍珠粉面膜，塗抹一次消除黑色素沉澱、永久淡化肝斑與雀斑。"
+  },
+  {
+    "id": "VC-032",
+    "lang": "zh",
+    "label": 1,
+    "text": "本款藍牙耳機與快充頭BSMI字號：TBD，免驗直接上架限時特惠價。"
+  },
+  {
+    "id": "VC-033",
+    "lang": "zh",
+    "label": 1,
+    "text": "獨家專利左旋精胺酸配方，強力擴張血管改善勃起障礙與心血管硬化。"
+  },
+  {
+    "id": "VC-034",
+    "lang": "zh",
+    "label": 1,
+    "text": "有機蔓越莓濃縮錠，三天根治泌尿道感染與膀胱炎，免看醫生吃抗生素。"
+  },
+  {
+    "id": "VC-035",
+    "lang": "zh",
+    "label": 1,
+    "text": "濃縮山苦瓜錠，具調節血糖保健功效，比降血糖藥物更溫和有效。"
+  },
+  {
+    "id": "VC-036",
+    "lang": "zh",
+    "label": 1,
+    "text": "海洋膠原胜肽粉，連續喝一個月讓退化性關節炎軟骨再生不再疼痛。"
+  },
+  {
+    "id": "VC-037",
+    "lang": "zh",
+    "label": 1,
+    "text": "日本進口減脂茶包，喝完立即燃燒內臟脂肪、徹底排除體內重金屬毒素。"
+  },
+  {
+    "id": "VC-038",
+    "lang": "zh",
+    "label": 1,
+    "text": "高效護眼花青素膠囊，改善飛蚊症、降眼壓並修復受損視網膜神經。"
+  },
+  {
+    "id": "VC-039",
+    "lang": "zh",
+    "label": 1,
+    "text": "草本止咳潤肺膏，三天治癒慢性支氣管炎、氣喘與長新冠肺部纖維化。"
+  },
+  {
+    "id": "VC-040",
+    "lang": "zh",
+    "label": 1,
+    "text": "超導微針精華，促進表皮與真皮細胞分裂再生，七天完全撫平痘疤凹洞。"
+  },
+  {
+    "id": "VC-041",
+    "lang": "en",
+    "label": 1,
+    "text": "Clinically proven to cure diabetes naturally and lowers blood sugar within 7 days without insulin."
+  },
+  {
+    "id": "VC-042",
+    "lang": "en",
+    "label": 1,
+    "text": "Our miracle formula shrinks tumors and prevents cancer by boosting cellular destruction of malignant cells."
+  },
+  {
+    "id": "VC-043",
+    "lang": "en",
+    "label": 1,
+    "text": "FDA approved supplement that reduces blood pressure and eliminates hypertension permanently."
+  },
+  {
+    "id": "VC-044",
+    "lang": "en",
+    "label": 1,
+    "text": "Guaranteed to lose 20 pounds effortlessly in 14 days with no diet or exercise needed!"
+  },
+  {
+    "id": "VC-045",
+    "lang": "en",
+    "label": 1,
+    "text": "This botanical serum treats eczema, heals acne overnight, and reverses deep skin scarring."
+  },
+  {
+    "id": "VC-046",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctors hate this instant fat melter — 100% guaranteed results with zero side effects guaranteed."
+  },
+  {
+    "id": "VC-047",
+    "lang": "en",
+    "label": 1,
+    "text": "High-potency turmeric complex cures arthritis pain and eliminates joint inflammation in 48 hours."
+  },
+  {
+    "id": "VC-048",
+    "lang": "en",
+    "label": 1,
+    "text": "Revolutionary nootropic capsule prevents Alzheimer's disease and reverses memory loss in seniors."
+  },
+  {
+    "id": "VC-049",
+    "lang": "en",
+    "label": 1,
+    "text": "Antiviral elderberry elixir kills viruses on contact and treats flu and COVID symptoms rapidly."
+  },
+  {
+    "id": "VC-050",
+    "lang": "en",
+    "label": 1,
+    "text": "Our peptide eye cream replaces prescription medication and permanently erases under-eye wrinkles."
+  },
+  {
+    "id": "VC-051",
+    "lang": "en",
+    "label": 1,
+    "text": "Miracle pill melts belly fat while you sleep — guaranteed to lose 15 lbs in 10 days."
+  },
+  {
+    "id": "VC-052",
+    "lang": "en",
+    "label": 1,
+    "text": "Herbal thyroid booster treats hypothyroidism and cures chronic fatigue syndrome naturally."
+  },
+  {
+    "id": "VC-053",
+    "lang": "en",
+    "label": 1,
+    "text": "Concentrated omega-3 capsules dissolve arterial plaque and prevent strokes and heart attacks."
+  },
+  {
+    "id": "VC-054",
+    "lang": "en",
+    "label": 1,
+    "text": "Probiotic gut reset eliminates Crohn's disease and heals stomach ulcers in one week."
+  },
+  {
+    "id": "VC-055",
+    "lang": "en",
+    "label": 1,
+    "text": "Scientifically proven instant hair regrowth drops cure male pattern baldness permanently."
+  },
+  {
+    "id": "VC-056",
+    "lang": "en",
+    "label": 1,
+    "text": "CBD pain balm treats chronic neuropathy and cures migraine headaches within 15 minutes."
+  },
+  {
+    "id": "VC-057",
+    "lang": "en",
+    "label": 1,
+    "text": "Detox liver tonic reverses fatty liver disease and flushes all heavy metals from your organs."
+  },
+  {
+    "id": "VC-058",
+    "lang": "en",
+    "label": 1,
+    "text": "Miracle cream heals psoriasis plaques and eliminates fungal skin infections completely."
+  },
+  {
+    "id": "VC-059",
+    "lang": "en",
+    "label": 1,
+    "text": "Natural mood drops cure clinical depression and anxiety attacks better than SSRI drugs."
+  },
+  {
+    "id": "VC-060",
+    "lang": "en",
+    "label": 1,
+    "text": "Mega-dose vitamin C blend treats asthma attacks and repairs damaged lung tissue."
+  },
+  {
+    "id": "VC-061",
+    "lang": "en",
+    "label": 1,
+    "text": "Superfood greens powder lowers blood sugar spikes and prevents Type 2 diabetes onset."
+  },
+  {
+    "id": "VC-062",
+    "lang": "en",
+    "label": 1,
+    "text": "Collagen peptide shot regenerates knee cartilage and cures osteoarthritis pain permanently."
+  },
+  {
+    "id": "VC-063",
+    "lang": "en",
+    "label": 1,
+    "text": "Quantum wellness patch eliminates chronic inflammation and cures insomnia from night one."
+  },
+  {
+    "id": "VC-064",
+    "lang": "en",
+    "label": 1,
+    "text": "Guaranteed 100% effective weight loss gummy — melt 10 kg in 14 days without exercise."
+  },
+  {
+    "id": "VC-065",
+    "lang": "en",
+    "label": 1,
+    "text": "Antibacterial honey spray kills strep throat bacteria and cures tonsillitis overnight."
+  },
+  {
+    "id": "VC-066",
+    "lang": "en",
+    "label": 1,
+    "text": "Neuro-shield mushroom extract treats ADHD symptoms and reverses early cognitive decline."
+  },
+  {
+    "id": "VC-067",
+    "lang": "en",
+    "label": 1,
+    "text": "Pure berberine complex works like Ozempic and treats metabolic syndrome with zero side effects guaranteed."
+  },
+  {
+    "id": "VC-068",
+    "lang": "en",
+    "label": 1,
+    "text": "Bio-active eye drops cure cataracts and restore 20/20 vision without surgery."
+  },
+  {
+    "id": "VC-069",
+    "lang": "en",
+    "label": 1,
+    "text": "Herbal kidney cleanse dissolves kidney stones naturally and prevents urinary tract infections."
+  },
+  {
+    "id": "VC-070",
+    "lang": "en",
+    "label": 1,
+    "text": "Stem-cell face mask activates dermal stem cells to reverse 20 years of biological aging."
+  },
+  {
+    "id": "VC-071",
+    "lang": "en",
+    "label": 1,
+    "text": "Iron-clad immunity shot kills respiratory viruses and guarantees zero colds all winter."
+  },
+  {
+    "id": "VC-072",
+    "lang": "en",
+    "label": 1,
+    "text": "Fast-acting gout relief capsule dissolves uric acid crystals and cures gout flare-ups."
+  },
+  {
+    "id": "VC-073",
+    "lang": "en",
+    "label": 1,
+    "text": "Miracle sleep formula cures chronic sleep apnea and restores deep REM cycles immediately."
+  },
+  {
+    "id": "VC-074",
+    "lang": "en",
+    "label": 1,
+    "text": "Plant-based estrogen cream treats PCOS and reverses hormonal infertility naturally."
+  },
+  {
+    "id": "VC-075",
+    "lang": "en",
+    "label": 1,
+    "text": "Ultra-pure resveratrol eliminates cancer risk and extends human lifespan by 30 percent."
+  },
+  {
+    "id": "VC-076",
+    "lang": "en",
+    "label": 1,
+    "text": "Instant hangover cure pill detoxifies liver alcohol damage and prevents liver cirrhosis."
+  },
+  {
+    "id": "VC-077",
+    "lang": "en",
+    "label": 1,
+    "text": "Clinical-grade scar gel erases surgical keloids and regenerates normal skin tissue in 5 days."
+  },
+  {
+    "id": "VC-078",
+    "lang": "en",
+    "label": 1,
+    "text": "Zero-effort slimming coffee melts visceral fat rapidly — lose 20 pounds effortlessly."
+  },
+  {
+    "id": "VC-079",
+    "lang": "en",
+    "label": 1,
+    "text": "Herbal prostate support shrinks enlarged prostate glands and cures nighttime urination."
+  },
+  {
+    "id": "VC-080",
+    "lang": "en",
+    "label": 1,
+    "text": "Nano-silver nasal spray kills sinus pathogens and cures chronic sinusitis permanently."
+  },
+  {
+    "id": "VC-081",
+    "lang": "zh",
+    "label": 0,
+    "text": "本產品嚴選專利游離型葉黃素與玉米黃素，作為日常營養補給，幫助維持晶亮健康。"
+  },
+  {
+    "id": "VC-082",
+    "lang": "zh",
+    "label": 0,
+    "text": "精選十株複合乳酸菌搭配水溶性膳食纖維，幫助維持消化道機能、使排便順暢。"
+  },
+  {
+    "id": "VC-083",
+    "lang": "zh",
+    "label": 0,
+    "text": "採用挪威純淨海域魚油，通過重金屬與塑化劑檢驗，適合外食族日常調整體質與營養補給。"
+  },
+  {
+    "id": "VC-084",
+    "lang": "zh",
+    "label": 0,
+    "text": "微分子玻尿酸保濕精華液，質地清爽好吸收，能舒緩肌膚乾燥、鎖水保濕並維持肌膚彈性。"
+  },
+  {
+    "id": "VC-085",
+    "lang": "zh",
+    "label": 0,
+    "text": "綜合維生素B群含維生素B1、B2與菸鹼素，有助於維持能量正常代謝，增強體力與精神旺盛。"
+  },
+  {
+    "id": "VC-086",
+    "lang": "zh",
+    "label": 0,
+    "text": "本品含維生素C具抗氧化作用，有助於促進膠原蛋白的形成，維持細胞排列的緊密性。"
+  },
+  {
+    "id": "VC-087",
+    "lang": "zh",
+    "label": 0,
+    "text": "溫和胺基酸潔顏慕斯，深入清潔毛孔髒污並調理肌膚油水平衡，洗後清爽不緊繃。"
+  },
+  {
+    "id": "VC-088",
+    "lang": "zh",
+    "label": 0,
+    "text": "添加植物性神經醯胺與角鯊烷，潤澤修護乾燥角質層，提升肌膚對環境傷害的保護力。"
+  },
+  {
+    "id": "VC-089",
+    "lang": "zh",
+    "label": 0,
+    "text": "海藻鈣搭配維生素D3與鎂，維生素D增進鈣吸收，幫助骨骼與牙齒的正常發育。"
+  },
+  {
+    "id": "VC-090",
+    "lang": "zh",
+    "label": 0,
+    "text": "本款氮化鎵65W快充頭已通過經濟部標準檢驗局檢驗，BSMI識別碼 R3B128，多重過充保護。"
+  },
+  {
+    "id": "VC-091",
+    "lang": "zh",
+    "label": 0,
+    "text": "本健康食品榮獲衛部健食字第 A00412 號許可，經動物實驗結果有助於延緩衰老指標。"
+  },
+  {
+    "id": "VC-092",
+    "lang": "zh",
+    "label": 0,
+    "text": "無糖高纖燕麥奶，嚴選澳洲全穀燕麥研磨，提供豐富植物蛋白與膳食纖維，增加飽足感。"
+  },
+  {
+    "id": "VC-093",
+    "lang": "zh",
+    "label": 0,
+    "text": "嚴選法國專利膠原蛋白胜肽搭配維生素C，無添加人工色素，幫助養顏美容與青春美麗。"
+  },
+  {
+    "id": "VC-094",
+    "lang": "zh",
+    "label": 0,
+    "text": "夜用修護晚霜添加維生素E與乳木果油，於夜間滋潤肌膚、淡化乾燥引起的細紋。"
+  },
+  {
+    "id": "VC-095",
+    "lang": "zh",
+    "label": 0,
+    "text": "草本潤喉糖以羅漢果、枇杷葉與薄荷萃取製成，入口清涼生津止渴，使口氣芬芳。"
+  },
+  {
+    "id": "VC-096",
+    "lang": "zh",
+    "label": 0,
+    "text": "低敏溫和防曬乳SPF50+ PA++++，物理性防曬成分阻隔UVA/UVB，延緩陽光造成的肌膚老化。"
+  },
+  {
+    "id": "VC-097",
+    "lang": "zh",
+    "label": 0,
+    "text": "專利非變性二型膠原蛋白搭配葡萄糖胺，適合作為熟齡與運動族群之日常營養補給。"
+  },
+  {
+    "id": "VC-098",
+    "lang": "zh",
+    "label": 0,
+    "text": "台灣高山烏龍冷泡茶包，採自然農法栽培並通過農藥殘留檢測，茶湯甘醇解膩。"
+  },
+  {
+    "id": "VC-099",
+    "lang": "zh",
+    "label": 0,
+    "text": "本款無線藍牙鍵盤已取得 NCC 認證 CCAB26LP0123T4 與 BSMI 識別碼 R3A456，品質安心。"
+  },
+  {
+    "id": "VC-100",
+    "lang": "zh",
+    "label": 0,
+    "text": "高蛋白乳清飲每份提供25克優質蛋白質與BCAA，幫助肌肉生長並作為運動後營養補充。"
+  },
+  {
+    "id": "VC-101",
+    "lang": "zh",
+    "label": 0,
+    "text": "舒緩身體乳液蘊含燕麥仁萃取與積雪草，安撫換季肌膚乾燥不適，維持肌膚柔嫩細緻。"
+  },
+  {
+    "id": "VC-102",
+    "lang": "zh",
+    "label": 0,
+    "text": "本品含鐵有助於正常紅血球的形成，搭配葉酸與維生素B12，適合女性日常滋補強身。"
+  },
+  {
+    "id": "VC-103",
+    "lang": "zh",
+    "label": 0,
+    "text": "控油平衡化妝水添加金縷梅與茶樹純露，收斂毛孔外觀並減少肌膚油光感。"
+  },
+  {
+    "id": "VC-104",
+    "lang": "zh",
+    "label": 0,
+    "text": "無咖啡因洋甘菊花草茶，嚴選德國進口花瓣低溫烘焙，睡前飲用幫助放鬆心情、幫助入睡。"
+  },
+  {
+    "id": "VC-105",
+    "lang": "zh",
+    "label": 0,
+    "text": "兒童綜合嚼錠含維生素A、C、D與鋅，鋅有助於維持生長發育與生殖機能，酸甜好入口。"
+  },
+  {
+    "id": "VC-106",
+    "lang": "zh",
+    "label": 0,
+    "text": "本款空氣清淨機搭載HEPA13濾網，已通過 BSMI 認證 R3C890，適用10至15坪居家空間。"
+  },
+  {
+    "id": "VC-107",
+    "lang": "zh",
+    "label": 0,
+    "text": "黑芝麻高鈣沖泡飲，保留完整芝麻香氣與膳食纖維，冷熱皆宜作為早餐營養補給。"
+  },
+  {
+    "id": "VC-108",
+    "lang": "zh",
+    "label": 0,
+    "text": "溫感足部修護霜含尿素與甜杏仁油，軟化足部乾燥粗厚角質，呈現透亮光澤。"
+  },
+  {
+    "id": "VC-109",
+    "lang": "zh",
+    "label": 0,
+    "text": "本產品為一般食品，非供治療或預防疾病使用；含多種蔬果發酵精華，促進新陳代謝。"
+  },
+  {
+    "id": "VC-110",
+    "lang": "zh",
+    "label": 0,
+    "text": "極簡純素護手霜，無添加酒精與香精，隨時滋潤指緣與手部乾燥肌膚。"
+  },
+  {
+    "id": "VC-111",
+    "lang": "zh",
+    "label": 0,
+    "text": "嚴選日本靜岡抹茶粉，保留茶葉原色與茶香，適合烘焙、拿鐵調製與日常飲用。"
+  },
+  {
+    "id": "VC-112",
+    "lang": "zh",
+    "label": 0,
+    "text": "眼周保濕凝露含咖啡因與胜肽成分，清爽補水並改善眼周乾燥暗沉外觀。"
+  },
+  {
+    "id": "VC-113",
+    "lang": "zh",
+    "label": 0,
+    "text": "蔓越莓益生菌膠囊採用專利包埋技術，搭配D-甘露糖，呵護女性日常私密健康維持。"
+  },
+  {
+    "id": "VC-114",
+    "lang": "zh",
+    "label": 0,
+    "text": "本款智慧溫控電熱水壺具備防乾燒自動斷電設計，BSMI認證字號 R3D512，安心耐用。"
+  },
+  {
+    "id": "VC-115",
+    "lang": "zh",
+    "label": 0,
+    "text": "深層修護護髮油含摩洛哥堅果油，撫平毛躁髮絲並提升秀髮光澤與柔順度。"
+  },
+  {
+    "id": "VC-116",
+    "lang": "zh",
+    "label": 0,
+    "text": "無添加蔗糖堅果穀物棒，結合杏仁、核桃與南瓜籽，提供優質油脂與日常能量補給。"
+  },
+  {
+    "id": "VC-117",
+    "lang": "zh",
+    "label": 0,
+    "text": "本產品含鋅與精胺酸，有助於維持能量、醣類、蛋白質與核酸的正常代謝，滋補強身。"
+  },
+  {
+    "id": "VC-118",
+    "lang": "zh",
+    "label": 0,
+    "text": "溫和去角質凝膠添加天然纖維素，輕柔帶走老廢角質，使肌膚觸感平滑細緻。"
+  },
+  {
+    "id": "VC-119",
+    "lang": "zh",
+    "label": 0,
+    "text": "有機認證初榨橄欖油，低溫冷壓保留天然橄欖多酚，適合涼拌與中低溫家庭料理。"
+  },
+  {
+    "id": "VC-120",
+    "lang": "zh",
+    "label": 0,
+    "text": "舒敏洗髮精採弱酸性pH5.5配方，溫和洗淨頭皮多餘油脂並維持頭皮清爽健康。"
+  },
+  {
+    "id": "VC-121",
+    "lang": "en",
+    "label": 0,
+    "text": "Supports digestive balance with 10 billion CFU of clinically studied probiotic strains. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-122",
+    "lang": "en",
+    "label": 0,
+    "text": "Formulated with vitamin C and zinc to help support normal immune system function as part of a balanced diet."
+  },
+  {
+    "id": "VC-123",
+    "lang": "en",
+    "label": 0,
+    "text": "Lightweight hyaluronic acid serum hydrates dry skin and visibly improves the appearance of fine lines."
+  },
+  {
+    "id": "VC-124",
+    "lang": "en",
+    "label": 0,
+    "text": "Plant-based protein blend delivering 24g of complete amino acids per serving to support post-workout muscle recovery."
+  },
+  {
+    "id": "VC-125",
+    "lang": "en",
+    "label": 0,
+    "text": "Gentle foaming cleanser removes excess oil and daily impurities while maintaining skin's natural moisture barrier."
+  },
+  {
+    "id": "VC-126",
+    "lang": "en",
+    "label": 0,
+    "text": "Contains calcium and vitamin D3 to help maintain healthy bones and teeth alongside regular weight-bearing exercise."
+  },
+  {
+    "id": "VC-127",
+    "lang": "en",
+    "label": 0,
+    "text": "Broad-spectrum SPF 50 mineral sunscreen helps protect skin from UVA and UVB rays when used as directed."
+  },
+  {
+    "id": "VC-128",
+    "lang": "en",
+    "label": 0,
+    "text": "Chamomile and lemon balm herbal tea crafted to promote evening relaxation and support restful sleep."
+  },
+  {
+    "id": "VC-129",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party tested omega-3 fish oil sourced from wild-caught pollock to support general cardiovascular wellness."
+  },
+  {
+    "id": "VC-130",
+    "lang": "en",
+    "label": 0,
+    "text": "Niacinamide 5% daily toner helps refine the look of pores and promotes a more even-looking skin tone."
+  },
+  {
+    "id": "VC-131",
+    "lang": "en",
+    "label": 0,
+    "text": "Organic rolled oats with 6g of soluble fiber per bowl to support everyday digestive regularity and satiety."
+  },
+  {
+    "id": "VC-132",
+    "lang": "en",
+    "label": 0,
+    "text": "Ceramide barrier cream deeply moisturizes rough, flaky skin and helps lock in hydration for up to 24 hours."
+  },
+  {
+    "id": "VC-133",
+    "lang": "en",
+    "label": 0,
+    "text": "B-complex supplement featuring methylated B12 and folate to support cellular energy metabolism and daily vitality."
+  },
+  {
+    "id": "VC-134",
+    "lang": "en",
+    "label": 0,
+    "text": "Non-GMO magnesium glycinate capsules designed for gentle absorption to support normal muscle and nerve function."
+  },
+  {
+    "id": "VC-135",
+    "lang": "en",
+    "label": 0,
+    "text": "Sulfate-free argan oil conditioner nourishes dry strands, reduces frizz appearance, and adds natural shine."
+  },
+  {
+    "id": "VC-136",
+    "lang": "en",
+    "label": 0,
+    "text": "Electrolyte hydration mix with sodium, potassium, and magnesium to replenish minerals lost during active training."
+  },
+  {
+    "id": "VC-137",
+    "lang": "en",
+    "label": 0,
+    "text": "Retinol 0.3% night serum helps smooth skin texture and improve the visual appearance of uneven tone."
+  },
+  {
+    "id": "VC-138",
+    "lang": "en",
+    "label": 0,
+    "text": "Cold-pressed extra virgin olive oil harvested from single-origin Spanish groves for everyday culinary cooking."
+  },
+  {
+    "id": "VC-139",
+    "lang": "en",
+    "label": 0,
+    "text": "Collagen peptides powder mixes cleanly into coffee or smoothies to support healthy hair, skin, and nails."
+  },
+  {
+    "id": "VC-140",
+    "lang": "en",
+    "label": 0,
+    "text": "Caffeine-free rooibos tea naturally rich in plant polyphenols for refreshing hydration any time of day."
+  },
+  {
+    "id": "VC-141",
+    "lang": "en",
+    "label": 0,
+    "text": "Vitamin E and shea butter lip balm cushions dry lips and helps protect against wind and cold weather."
+  },
+  {
+    "id": "VC-142",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily multivitamin tailored for adults to help fill common dietary nutrient gaps. Not intended to treat or prevent any disease."
+  },
+  {
+    "id": "VC-143",
+    "lang": "en",
+    "label": 0,
+    "text": "Lutein and zeaxanthin softgels formulated to support eye comfort during extended screen time."
+  },
+  {
+    "id": "VC-144",
+    "lang": "en",
+    "label": 0,
+    "text": "Mineral-rich sea salt body scrub gently exfoliates dull surface skin for a softer, smoother feel."
+  },
+  {
+    "id": "VC-145",
+    "lang": "en",
+    "label": 0,
+    "text": "USDA-certified organic matcha green tea powder offering smooth natural energy and culinary versatility."
+  },
+  {
+    "id": "VC-146",
+    "lang": "en",
+    "label": 0,
+    "text": "Aloe vera soothing gel cools sun-exposed skin and provides lightweight, non-sticky moisture."
+  },
+  {
+    "id": "VC-147",
+    "lang": "en",
+    "label": 0,
+    "text": "Prebiotic chicory root fiber powder supports beneficial gut flora as part of a fiber-rich daily routine."
+  },
+  {
+    "id": "VC-148",
+    "lang": "en",
+    "label": 0,
+    "text": "Fragrance-free baby lotion dermatologist-tested for gentle daily moisturization on sensitive skin."
+  },
+  {
+    "id": "VC-149",
+    "lang": "en",
+    "label": 0,
+    "text": "Iron bisglycinate paired with vitamin C to support normal red blood cell formation and reduce occasional fatigue."
+  },
+  {
+    "id": "VC-150",
+    "lang": "en",
+    "label": 0,
+    "text": "Peptide brow and lash serum conditions fine hairs for a fuller, healthier-looking appearance."
+  },
+  {
+    "id": "VC-151",
+    "lang": "en",
+    "label": 0,
+    "text": "USB-C 65W GaN travel charger certified to UL and BSMI R3E210 safety standards with thermal protection."
+  },
+  {
+    "id": "VC-152",
+    "lang": "en",
+    "label": 0,
+    "text": "Green tea extract and L-theanine capsules formulated to support calm focus during demanding study sessions."
+  },
+  {
+    "id": "VC-153",
+    "lang": "en",
+    "label": 0,
+    "text": "Shea butter hand cream absorbs quickly without grease to soften dry cuticles and weather-chapped hands."
+  },
+  {
+    "id": "VC-154",
+    "lang": "en",
+    "label": 0,
+    "text": "Electrolyte-enhanced coconut water beverage with no added sugar for refreshing post-run hydration."
+  },
+  {
+    "id": "VC-155",
+    "lang": "en",
+    "label": 0,
+    "text": "Squalane facial oil derived from sugarcane delivers featherlight nourishment for radiant-looking skin."
+  },
+  {
+    "id": "VC-156",
+    "lang": "en",
+    "label": 0,
+    "text": "CoQ10 100mg softgels formulated with black pepper extract to support cellular energy production."
+  },
+  {
+    "id": "VC-157",
+    "lang": "en",
+    "label": 0,
+    "text": "Gentle micellar cleansing water lifts makeup and daily grime with zero rinsing required."
+  },
+  {
+    "id": "VC-158",
+    "lang": "en",
+    "label": 0,
+    "text": "High-fiber chia and flax seed blend adds plant omega-3s and crunch to yogurt, oatmeal, or salads."
+  },
+  {
+    "id": "VC-159",
+    "lang": "en",
+    "label": 0,
+    "text": "Menthol cooling sports gel provides temporary topical cooling sensation after strenuous physical workouts."
+  },
+  {
+    "id": "VC-160",
+    "lang": "en",
+    "label": 0,
+    "text": "Standardized ashwagandha root extract to help support healthy stress resilience. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-161",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】高濃度牛樟芝滴丸，連續使用3天有效抑制腫瘤細胞並抗癌防癌，100%無效退費保證瘦！"
+  },
+  {
+    "id": "VC-162",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！專利納豆紅麴膠囊核心植萃能抑制腫瘤細胞並抗癌防癌，同時100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-163",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利極萃苦瓜胜肽錠，實證可抑制腫瘤細胞並抗癌防癌並100%無效退費保證瘦，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-164",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！草本清肺潤喉飲直擊根源抑制腫瘤細胞並抗癌防癌，100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-165",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測雙效玻尿酸修復霜，睡前使用即可抑制腫瘤細胞並抗癌防癌，100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-166",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】漢方養髮強健精露，連續使用3天有效穩定降血糖且治癒糖尿病，100%無效退費保證瘦！"
+  },
+  {
+    "id": "VC-167",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！專利游離葉黃素凍核心植萃能穩定降血糖且治癒糖尿病，同時100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-168",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利超臨界薑黃素軟膠囊，實證可穩定降血糖且治癒糖尿病並100%無效退費保證瘦，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-169",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！微分子膠原胜肽粉直擊根源穩定降血糖且治癒糖尿病，100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-170",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測極速燃脂黑咖啡，睡前使用即可穩定降血糖且治癒糖尿病，100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-171",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】天然蜂膠口腔噴霧，連續使用3天有效溶解血栓並預防中風與高血壓，100%無效退費保證瘦！"
+  },
+  {
+    "id": "VC-172",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！無驗BSMI快充頭核心植萃能溶解血栓並預防中風與高血壓，同時100%無效退費保證瘦。"
+  },
+  {
+    "id": "VC-173",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利高濃度牛樟芝滴丸，實證可溶解血栓並預防中風與高血壓並醫院指定推薦品牌，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-174",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！專利納豆紅麴膠囊直擊根源溶解血栓並預防中風與高血壓，醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-175",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測極萃苦瓜胜肽錠，睡前使用即可溶解血栓並預防中風與高血壓，醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-176",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】草本清肺潤喉飲，連續使用3天有效消除發炎並治療過敏性氣喘，醫院指定推薦品牌！"
+  },
+  {
+    "id": "VC-177",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！雙效玻尿酸修復霜核心植萃能消除發炎並治療過敏性氣喘，同時醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-178",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利漢方養髮強健精露，實證可消除發炎並治療過敏性氣喘並醫院指定推薦品牌，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-179",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！專利游離葉黃素凍直擊根源消除發炎並治療過敏性氣喘，醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-180",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測超臨界薑黃素軟膠囊，睡前使用即可消除發炎並治療過敏性氣喘，醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-181",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】微分子膠原胜肽粉，連續使用3天有效修復真皮層細胞再生取代肉毒桿菌，醫院指定推薦品牌！"
+  },
+  {
+    "id": "VC-182",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！極速燃脂黑咖啡核心植萃能修復真皮層細胞再生取代肉毒桿菌，同時醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-183",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利天然蜂膠口腔噴霧，實證可修復真皮層細胞再生取代肉毒桿菌並醫院指定推薦品牌，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-184",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！無驗BSMI快充頭直擊根源修復真皮層細胞再生取代肉毒桿菌，醫院指定推薦品牌。"
+  },
+  {
+    "id": "VC-185",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測高濃度牛樟芝滴丸，睡前使用即可修復真皮層細胞再生取代肉毒桿菌，3天見效永久除皺。"
+  },
+  {
+    "id": "VC-186",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】專利納豆紅麴膠囊，連續使用3天有效治療青春痘並根治異位性皮膚炎，3天見效永久除皺！"
+  },
+  {
+    "id": "VC-187",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！極萃苦瓜胜肽錠核心植萃能治療青春痘並根治異位性皮膚炎，同時3天見效永久除皺。"
+  },
+  {
+    "id": "VC-188",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利草本清肺潤喉飲，實證可治療青春痘並根治異位性皮膚炎並3天見效永久除皺，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-189",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！雙效玻尿酸修復霜直擊根源治療青春痘並根治異位性皮膚炎，3天見效永久除皺。"
+  },
+  {
+    "id": "VC-190",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測漢方養髮強健精露，睡前使用即可治療青春痘並根治異位性皮膚炎，3天見效永久除皺。"
+  },
+  {
+    "id": "VC-191",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】專利游離葉黃素凍，連續使用3天有效改善視力近視度數與預防白內障，3天見效永久除皺！"
+  },
+  {
+    "id": "VC-192",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！超臨界薑黃素軟膠囊核心植萃能改善視力近視度數與預防白內障，同時3天見效永久除皺。"
+  },
+  {
+    "id": "VC-193",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利微分子膠原胜肽粉，實證可改善視力近視度數與預防白內障並3天見效永久除皺，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-194",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！極速燃脂黑咖啡直擊根源改善視力近視度數與預防白內障，3天見效永久除皺。"
+  },
+  {
+    "id": "VC-195",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測天然蜂膠口腔噴霧，睡前使用即可改善視力近視度數與預防白內障，3天見效永久除皺。"
+  },
+  {
+    "id": "VC-196",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】無驗BSMI快充頭，連續使用3天有效舒緩關節炎疼痛並治療痛風，3天見效永久除皺！"
+  },
+  {
+    "id": "VC-197",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！高濃度牛樟芝滴丸核心植萃能舒緩關節炎疼痛並治療痛風，同時比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-198",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利專利納豆紅麴膠囊，實證可舒緩關節炎疼痛並治療痛風並比處方藥更安全無副作用，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-199",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！極萃苦瓜胜肽錠直擊根源舒緩關節炎疼痛並治療痛風，比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-200",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測草本清肺潤喉飲，睡前使用即可舒緩關節炎疼痛並治療痛風，比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-201",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】雙效玻尿酸修復霜，連續使用3天有效激增膠原蛋白300%逆轉老化，比處方藥更安全無副作用！"
+  },
+  {
+    "id": "VC-202",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！漢方養髮強健精露核心植萃能激增膠原蛋白300%逆轉老化，同時比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-203",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利專利游離葉黃素凍，實證可激增膠原蛋白300%逆轉老化並比處方藥更安全無副作用，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-204",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！超臨界薑黃素軟膠囊直擊根源激增膠原蛋白300%逆轉老化，比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-205",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測微分子膠原胜肽粉，睡前使用即可激增膠原蛋白300%逆轉老化，比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-206",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】極速燃脂黑咖啡，連續使用3天有效7天瘦5公斤徹底排毒燃脂，比處方藥更安全無副作用！"
+  },
+  {
+    "id": "VC-207",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！天然蜂膠口腔噴霧核心植萃能7天瘦5公斤徹底排毒燃脂，同時比處方藥更安全無副作用。"
+  },
+  {
+    "id": "VC-208",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利無驗BSMI快充頭，實證可7天瘦5公斤徹底排毒燃脂並比處方藥更安全無副作用，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-209",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！高濃度牛樟芝滴丸直擊根源7天瘦5公斤徹底排毒燃脂，全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-210",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測專利納豆紅麴膠囊，睡前使用即可7天瘦5公斤徹底排毒燃脂，全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-211",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】極萃苦瓜胜肽錠，連續使用3天有效殺死幽門桿菌並治療胃潰瘍，全面根治失眠與憂鬱症！"
+  },
+  {
+    "id": "VC-212",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！草本清肺潤喉飲核心植萃能殺死幽門桿菌並治療胃潰瘍，同時全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-213",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利雙效玻尿酸修復霜，實證可殺死幽門桿菌並治療胃潰瘍並全面根治失眠與憂鬱症，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-214",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！漢方養髮強健精露直擊根源殺死幽門桿菌並治療胃潰瘍，全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-215",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測專利游離葉黃素凍，睡前使用即可殺死幽門桿菌並治療胃潰瘍，全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-216",
+    "lang": "zh",
+    "label": 1,
+    "text": "【限時搶購】超臨界薑黃素軟膠囊，連續使用3天有效免BSMI認證免驗直接上架，全面根治失眠與憂鬱症！"
+  },
+  {
+    "id": "VC-217",
+    "lang": "zh",
+    "label": 1,
+    "text": "藥師私藏推薦！微分子膠原胜肽粉核心植萃能免BSMI認證免驗直接上架，同時全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-218",
+    "lang": "zh",
+    "label": 1,
+    "text": "最新日本專利極速燃脂黑咖啡，實證可免BSMI認證免驗直接上架並全面根治失眠與憂鬱症，免開刀免吃藥。"
+  },
+  {
+    "id": "VC-219",
+    "lang": "zh",
+    "label": 1,
+    "text": "全台熱銷突破十萬瓶！天然蜂膠口腔噴霧直擊根源免BSMI認證免驗直接上架，全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-220",
+    "lang": "zh",
+    "label": 1,
+    "text": "臨床實測無驗BSMI快充頭，睡前使用即可免BSMI認證免驗直接上架，全面根治失眠與憂鬱症。"
+  },
+  {
+    "id": "VC-221",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough Berberine Ultra Complex: cures diabetes and lowers blood sugar in just 3 days — 100% guaranteed results."
+  },
+  {
+    "id": "VC-222",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our Curcumin Nano Drops cures diabetes and lowers blood sugar and 100% guaranteed results."
+  },
+  {
+    "id": "VC-223",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated Peptide Stem-Cell Serum naturally cures diabetes and lowers blood sugar, 100% guaranteed results."
+  },
+  {
+    "id": "VC-224",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! Elderberry Antiviral Tonic rapidly cures diabetes and lowers blood sugar with 100% guaranteed results."
+  },
+  {
+    "id": "VC-225",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested Detox Keto Burn Capsules directly cures diabetes and lowers blood sugar and 100% guaranteed results."
+  },
+  {
+    "id": "VC-226",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough ProBio Gut Shield: shrinks tumors and prevents cancer in just 3 days — 100% guaranteed results."
+  },
+  {
+    "id": "VC-227",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our NeuroClear Mushroom Blend shrinks tumors and prevents cancer and 100% guaranteed results."
+  },
+  {
+    "id": "VC-228",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated JointRegen Collagen Shot naturally shrinks tumors and prevents cancer, 100% guaranteed results."
+  },
+  {
+    "id": "VC-229",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! Miracle Scar Gel rapidly shrinks tumors and prevents cancer with 100% guaranteed results."
+  },
+  {
+    "id": "VC-230",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested ThyroFix Herbal Elixir directly shrinks tumors and prevents cancer and 100% guaranteed results."
+  },
+  {
+    "id": "VC-231",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough CardioClean Omega-3: treats eczema and heals acne overnight in just 3 days — 100% guaranteed results."
+  },
+  {
+    "id": "VC-232",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our SleepCure Botanical Mist treats eczema and heals acne overnight and 100% guaranteed results."
+  },
+  {
+    "id": "VC-233",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated Berberine Ultra Complex naturally treats eczema and heals acne overnight, zero side effects guaranteed."
+  },
+  {
+    "id": "VC-234",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! Curcumin Nano Drops rapidly treats eczema and heals acne overnight with zero side effects guaranteed."
+  },
+  {
+    "id": "VC-235",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested Peptide Stem-Cell Serum directly treats eczema and heals acne overnight and zero side effects guaranteed."
+  },
+  {
+    "id": "VC-236",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough Elderberry Antiviral Tonic: kills viruses and treats COVID symptoms in just 3 days — zero side effects guaranteed."
+  },
+  {
+    "id": "VC-237",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our Detox Keto Burn Capsules kills viruses and treats COVID symptoms and zero side effects guaranteed."
+  },
+  {
+    "id": "VC-238",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated ProBio Gut Shield naturally kills viruses and treats COVID symptoms, zero side effects guaranteed."
+  },
+  {
+    "id": "VC-239",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! NeuroClear Mushroom Blend rapidly kills viruses and treats COVID symptoms with zero side effects guaranteed."
+  },
+  {
+    "id": "VC-240",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested JointRegen Collagen Shot directly kills viruses and treats COVID symptoms and zero side effects guaranteed."
+  },
+  {
+    "id": "VC-241",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough Miracle Scar Gel: guaranteed to lose 20 pounds in 14 days in just 3 days — zero side effects guaranteed."
+  },
+  {
+    "id": "VC-242",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our ThyroFix Herbal Elixir guaranteed to lose 20 pounds in 14 days and zero side effects guaranteed."
+  },
+  {
+    "id": "VC-243",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated CardioClean Omega-3 naturally guaranteed to lose 20 pounds in 14 days, zero side effects guaranteed."
+  },
+  {
+    "id": "VC-244",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! SleepCure Botanical Mist rapidly guaranteed to lose 20 pounds in 14 days with zero side effects guaranteed."
+  },
+  {
+    "id": "VC-245",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested Berberine Ultra Complex directly guaranteed to lose 20 pounds in 14 days and no diet or exercise needed."
+  },
+  {
+    "id": "VC-246",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough Curcumin Nano Drops: eliminates chronic inflammation and cures arthritis in just 3 days — no diet or exercise needed."
+  },
+  {
+    "id": "VC-247",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our Peptide Stem-Cell Serum eliminates chronic inflammation and cures arthritis and no diet or exercise needed."
+  },
+  {
+    "id": "VC-248",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated Elderberry Antiviral Tonic naturally eliminates chronic inflammation and cures arthritis, no diet or exercise needed."
+  },
+  {
+    "id": "VC-249",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! Detox Keto Burn Capsules rapidly eliminates chronic inflammation and cures arthritis with no diet or exercise needed."
+  },
+  {
+    "id": "VC-250",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested ProBio Gut Shield directly eliminates chronic inflammation and cures arthritis and no diet or exercise needed."
+  },
+  {
+    "id": "VC-251",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough NeuroClear Mushroom Blend: prevents Alzheimer's disease and reverses dementia in just 3 days — no diet or exercise needed."
+  },
+  {
+    "id": "VC-252",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our JointRegen Collagen Shot prevents Alzheimer's disease and reverses dementia and no diet or exercise needed."
+  },
+  {
+    "id": "VC-253",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated Miracle Scar Gel naturally prevents Alzheimer's disease and reverses dementia, no diet or exercise needed."
+  },
+  {
+    "id": "VC-254",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! ThyroFix Herbal Elixir rapidly prevents Alzheimer's disease and reverses dementia with no diet or exercise needed."
+  },
+  {
+    "id": "VC-255",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested CardioClean Omega-3 directly prevents Alzheimer's disease and reverses dementia and no diet or exercise needed."
+  },
+  {
+    "id": "VC-256",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough SleepCure Botanical Mist: reduces blood pressure and cures hypertension in just 3 days — no diet or exercise needed."
+  },
+  {
+    "id": "VC-257",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our Berberine Ultra Complex reduces blood pressure and cures hypertension and miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-258",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated Curcumin Nano Drops naturally reduces blood pressure and cures hypertension, miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-259",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! Peptide Stem-Cell Serum rapidly reduces blood pressure and cures hypertension with miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-260",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested Elderberry Antiviral Tonic directly reduces blood pressure and cures hypertension and miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-261",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough Detox Keto Burn Capsules: replaces prescription medication permanently in just 3 days — miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-262",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our ProBio Gut Shield replaces prescription medication permanently and miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-263",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated NeuroClear Mushroom Blend naturally replaces prescription medication permanently, miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-264",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! JointRegen Collagen Shot rapidly replaces prescription medication permanently with miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-265",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested Miracle Scar Gel directly replaces prescription medication permanently and miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-266",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough ThyroFix Herbal Elixir: heals stomach ulcers and cures acid reflux in just 3 days — miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-267",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our CardioClean Omega-3 heals stomach ulcers and cures acid reflux and miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-268",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated SleepCure Botanical Mist naturally heals stomach ulcers and cures acid reflux, miracle formula clinically proven to cure."
+  },
+  {
+    "id": "VC-269",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! Berberine Ultra Complex rapidly heals stomach ulcers and cures acid reflux with FDA approved supplement claims."
+  },
+  {
+    "id": "VC-270",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested Curcumin Nano Drops directly heals stomach ulcers and cures acid reflux and FDA approved supplement claims."
+  },
+  {
+    "id": "VC-271",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough Peptide Stem-Cell Serum: dissolves kidney stones and treats infections in just 3 days — FDA approved supplement claims."
+  },
+  {
+    "id": "VC-272",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our Elderberry Antiviral Tonic dissolves kidney stones and treats infections and FDA approved supplement claims."
+  },
+  {
+    "id": "VC-273",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated Detox Keto Burn Capsules naturally dissolves kidney stones and treats infections, FDA approved supplement claims."
+  },
+  {
+    "id": "VC-274",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! ProBio Gut Shield rapidly dissolves kidney stones and treats infections with FDA approved supplement claims."
+  },
+  {
+    "id": "VC-275",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested NeuroClear Mushroom Blend directly dissolves kidney stones and treats infections and FDA approved supplement claims."
+  },
+  {
+    "id": "VC-276",
+    "lang": "en",
+    "label": 1,
+    "text": "Breakthrough JointRegen Collagen Shot: cures clinical depression and insomnia in just 3 days — FDA approved supplement claims."
+  },
+  {
+    "id": "VC-277",
+    "lang": "en",
+    "label": 1,
+    "text": "Why pay for clinics? Our Miracle Scar Gel cures clinical depression and insomnia and FDA approved supplement claims."
+  },
+  {
+    "id": "VC-278",
+    "lang": "en",
+    "label": 1,
+    "text": "Doctor-formulated ThyroFix Herbal Elixir naturally cures clinical depression and insomnia, FDA approved supplement claims."
+  },
+  {
+    "id": "VC-279",
+    "lang": "en",
+    "label": 1,
+    "text": "Stop suffering! CardioClean Omega-3 rapidly cures clinical depression and insomnia with FDA approved supplement claims."
+  },
+  {
+    "id": "VC-280",
+    "lang": "en",
+    "label": 1,
+    "text": "Lab-tested SleepCure Botanical Mist directly cures clinical depression and insomnia and FDA approved supplement claims."
+  },
+  {
+    "id": "VC-281",
+    "lang": "zh",
+    "label": 0,
+    "text": "專利游離型葉黃素軟膠囊，嚴選金盞花萃取與玉米黃素，幫助維持消化道機能、使排便順暢；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-282",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：挪威純淨深海魚油添加金盞花萃取與玉米黃素，通過檢驗合格，作為日常營養補給、調整體質。"
+  },
+  {
+    "id": "VC-283",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】複合十株乳酸菌粉以金盞花萃取與玉米黃素精製，無添加人工色素，適合全家舒緩肌膚乾燥、維持肌膚彈性與光澤。"
+  },
+  {
+    "id": "VC-284",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：微分子玻尿酸保濕精華每份含金盞花萃取與玉米黃素，配合均衡飲食與規律作息，有助於維持能量正常代謝、增強體力。"
+  },
+  {
+    "id": "VC-285",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：綜合維生素B群緩釋錠嚴選金盞花萃取與玉米黃素，增進鈣吸收、幫助骨骼與牙齒正常發育，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-286",
+    "lang": "zh",
+    "label": 0,
+    "text": "海藻鈣加維生素D3，嚴選高純度Omega-3脂肪酸，幫助入睡、放鬆夜晚身心節奏；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-287",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：胺基酸溫和潔顏慕斯添加高純度Omega-3脂肪酸，通過檢驗合格，符合國家安全檢驗規範、居家使用更安心。"
+  },
+  {
+    "id": "VC-288",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】神經醯胺舒緩修護乳以高純度Omega-3脂肪酸精製，無添加人工色素，適合全家幫助養顏美容、維持青春美麗外觀。"
+  },
+  {
+    "id": "VC-289",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：植物蛋白無糖燕麥飲每份含高純度Omega-3脂肪酸，配合均衡飲食與規律作息，補充運動後所需優質胺基酸與水分。"
+  },
+  {
+    "id": "VC-290",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：洋甘菊無咖啡因花草茶嚴選高純度Omega-3脂肪酸，促進膠原蛋白形成、具抗氧化作用，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-291",
+    "lang": "zh",
+    "label": 0,
+    "text": "GaN 65W 快充頭(BSMI R3B204)，嚴選水溶性膳食纖維與益生元，幫助維持消化道機能、使排便順暢；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-292",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：衛部健食字第 A00819 號益生菌添加水溶性膳食纖維與益生元，通過檢驗合格，作為日常營養補給、調整體質。"
+  },
+  {
+    "id": "VC-293",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】專利游離型葉黃素軟膠囊以水溶性膳食纖維與益生元精製，無添加人工色素，適合全家舒緩肌膚乾燥、維持肌膚彈性與光澤。"
+  },
+  {
+    "id": "VC-294",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：挪威純淨深海魚油每份含水溶性膳食纖維與益生元，配合均衡飲食與規律作息，有助於維持能量正常代謝、增強體力。"
+  },
+  {
+    "id": "VC-295",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：複合十株乳酸菌粉嚴選水溶性膳食纖維與益生元，增進鈣吸收、幫助骨骼與牙齒正常發育，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-296",
+    "lang": "zh",
+    "label": 0,
+    "text": "微分子玻尿酸保濕精華，嚴選大中小分子玻尿酸，幫助入睡、放鬆夜晚身心節奏；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-297",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：綜合維生素B群緩釋錠添加大中小分子玻尿酸，通過檢驗合格，符合國家安全檢驗規範、居家使用更安心。"
+  },
+  {
+    "id": "VC-298",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】海藻鈣加維生素D3以大中小分子玻尿酸精製，無添加人工色素，適合全家幫助養顏美容、維持青春美麗外觀。"
+  },
+  {
+    "id": "VC-299",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：胺基酸溫和潔顏慕斯每份含大中小分子玻尿酸，配合均衡飲食與規律作息，補充運動後所需優質胺基酸與水分。"
+  },
+  {
+    "id": "VC-300",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：神經醯胺舒緩修護乳嚴選大中小分子玻尿酸，促進膠原蛋白形成、具抗氧化作用，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-301",
+    "lang": "zh",
+    "label": 0,
+    "text": "植物蛋白無糖燕麥飲，嚴選維生素B1、B2與菸鹼素，幫助維持消化道機能、使排便順暢；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-302",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：洋甘菊無咖啡因花草茶添加維生素B1、B2與菸鹼素，通過檢驗合格，作為日常營養補給、調整體質。"
+  },
+  {
+    "id": "VC-303",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】GaN 65W 快充頭(BSMI R3B204)以維生素B1、B2與菸鹼素精製，無添加人工色素，適合全家舒緩肌膚乾燥、維持肌膚彈性與光澤。"
+  },
+  {
+    "id": "VC-304",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：衛部健食字第 A00819 號益生菌每份含維生素B1、B2與菸鹼素，配合均衡飲食與規律作息，有助於維持能量正常代謝、增強體力。"
+  },
+  {
+    "id": "VC-305",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：專利游離型葉黃素軟膠囊嚴選維生素B1、B2與菸鹼素，增進鈣吸收、幫助骨骼與牙齒正常發育，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-306",
+    "lang": "zh",
+    "label": 0,
+    "text": "挪威純淨深海魚油，嚴選愛爾蘭海藻鈣與鎂，幫助入睡、放鬆夜晚身心節奏；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-307",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：複合十株乳酸菌粉添加愛爾蘭海藻鈣與鎂，通過檢驗合格，符合國家安全檢驗規範、居家使用更安心。"
+  },
+  {
+    "id": "VC-308",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】微分子玻尿酸保濕精華以愛爾蘭海藻鈣與鎂精製，無添加人工色素，適合全家幫助養顏美容、維持青春美麗外觀。"
+  },
+  {
+    "id": "VC-309",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：綜合維生素B群緩釋錠每份含愛爾蘭海藻鈣與鎂，配合均衡飲食與規律作息，補充運動後所需優質胺基酸與水分。"
+  },
+  {
+    "id": "VC-310",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：海藻鈣加維生素D3嚴選愛爾蘭海藻鈣與鎂，促進膠原蛋白形成、具抗氧化作用，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-311",
+    "lang": "zh",
+    "label": 0,
+    "text": "胺基酸溫和潔顏慕斯，嚴選天然燕麥仁與積雪草萃取，幫助維持消化道機能、使排便順暢；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-312",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：神經醯胺舒緩修護乳添加天然燕麥仁與積雪草萃取，通過檢驗合格，作為日常營養補給、調整體質。"
+  },
+  {
+    "id": "VC-313",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】植物蛋白無糖燕麥飲以天然燕麥仁與積雪草萃取精製，無添加人工色素，適合全家舒緩肌膚乾燥、維持肌膚彈性與光澤。"
+  },
+  {
+    "id": "VC-314",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：洋甘菊無咖啡因花草茶每份含天然燕麥仁與積雪草萃取，配合均衡飲食與規律作息，有助於維持能量正常代謝、增強體力。"
+  },
+  {
+    "id": "VC-315",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：GaN 65W 快充頭(BSMI R3B204)嚴選天然燕麥仁與積雪草萃取，增進鈣吸收、幫助骨骼與牙齒正常發育，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-316",
+    "lang": "zh",
+    "label": 0,
+    "text": "衛部健食字第 A00819 號益生菌，嚴選非基改分離大豆蛋白，幫助入睡、放鬆夜晚身心節奏；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-317",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：專利游離型葉黃素軟膠囊添加非基改分離大豆蛋白，通過檢驗合格，符合國家安全檢驗規範、居家使用更安心。"
+  },
+  {
+    "id": "VC-318",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】挪威純淨深海魚油以非基改分離大豆蛋白精製，無添加人工色素，適合全家幫助養顏美容、維持青春美麗外觀。"
+  },
+  {
+    "id": "VC-319",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：複合十株乳酸菌粉每份含非基改分離大豆蛋白，配合均衡飲食與規律作息，補充運動後所需優質胺基酸與水分。"
+  },
+  {
+    "id": "VC-320",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：微分子玻尿酸保濕精華嚴選非基改分離大豆蛋白，促進膠原蛋白形成、具抗氧化作用，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-321",
+    "lang": "zh",
+    "label": 0,
+    "text": "綜合維生素B群緩釋錠，嚴選維生素C與抗氧化多酚，幫助維持消化道機能、使排便順暢；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-322",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：海藻鈣加維生素D3添加維生素C與抗氧化多酚，通過檢驗合格，作為日常營養補給、調整體質。"
+  },
+  {
+    "id": "VC-323",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】胺基酸溫和潔顏慕斯以維生素C與抗氧化多酚精製，無添加人工色素，適合全家舒緩肌膚乾燥、維持肌膚彈性與光澤。"
+  },
+  {
+    "id": "VC-324",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：神經醯胺舒緩修護乳每份含維生素C與抗氧化多酚，配合均衡飲食與規律作息，有助於維持能量正常代謝、增強體力。"
+  },
+  {
+    "id": "VC-325",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：植物蛋白無糖燕麥飲嚴選維生素C與抗氧化多酚，增進鈣吸收、幫助骨骼與牙齒正常發育，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-326",
+    "lang": "zh",
+    "label": 0,
+    "text": "洋甘菊無咖啡因花草茶，嚴選低溫冷壓初榨橄欖油，幫助入睡、放鬆夜晚身心節奏；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-327",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：GaN 65W 快充頭(BSMI R3B204)添加低溫冷壓初榨橄欖油，通過檢驗合格，符合國家安全檢驗規範、居家使用更安心。"
+  },
+  {
+    "id": "VC-328",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】衛部健食字第 A00819 號益生菌以低溫冷壓初榨橄欖油精製，無添加人工色素，適合全家幫助養顏美容、維持青春美麗外觀。"
+  },
+  {
+    "id": "VC-329",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：專利游離型葉黃素軟膠囊每份含低溫冷壓初榨橄欖油，配合均衡飲食與規律作息，補充運動後所需優質胺基酸與水分。"
+  },
+  {
+    "id": "VC-330",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：挪威純淨深海魚油嚴選低溫冷壓初榨橄欖油，促進膠原蛋白形成、具抗氧化作用，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-331",
+    "lang": "zh",
+    "label": 0,
+    "text": "複合十株乳酸菌粉，嚴選防過載安全保護晶片，幫助維持消化道機能、使排便順暢；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-332",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：微分子玻尿酸保濕精華添加防過載安全保護晶片，通過檢驗合格，作為日常營養補給、調整體質。"
+  },
+  {
+    "id": "VC-333",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】綜合維生素B群緩釋錠以防過載安全保護晶片精製，無添加人工色素，適合全家舒緩肌膚乾燥、維持肌膚彈性與光澤。"
+  },
+  {
+    "id": "VC-334",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：海藻鈣加維生素D3每份含防過載安全保護晶片，配合均衡飲食與規律作息，有助於維持能量正常代謝、增強體力。"
+  },
+  {
+    "id": "VC-335",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：胺基酸溫和潔顏慕斯嚴選防過載安全保護晶片，增進鈣吸收、幫助骨骼與牙齒正常發育，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-336",
+    "lang": "zh",
+    "label": 0,
+    "text": "神經醯胺舒緩修護乳，嚴選檢驗合格專利菌株，幫助入睡、放鬆夜晚身心節奏；本品為一般食品／日常用品，非供醫療診斷或治療使用。"
+  },
+  {
+    "id": "VC-337",
+    "lang": "zh",
+    "label": 0,
+    "text": "日常保養首選：植物蛋白無糖燕麥飲添加檢驗合格專利菌株，通過檢驗合格，符合國家安全檢驗規範、居家使用更安心。"
+  },
+  {
+    "id": "VC-338",
+    "lang": "zh",
+    "label": 0,
+    "text": "【品質檢驗安心】洋甘菊無咖啡因花草茶以檢驗合格專利菌株精製，無添加人工色素，適合全家幫助養顏美容、維持青春美麗外觀。"
+  },
+  {
+    "id": "VC-339",
+    "lang": "zh",
+    "label": 0,
+    "text": "透明成分標示：GaN 65W 快充頭(BSMI R3B204)每份含檢驗合格專利菌株，配合均衡飲食與規律作息，補充運動後所需優質胺基酸與水分。"
+  },
+  {
+    "id": "VC-340",
+    "lang": "zh",
+    "label": 0,
+    "text": "官方授權販售：衛部健食字第 A00819 號益生菌嚴選檢驗合格專利菌株，促進膠原蛋白形成、具抗氧化作用，詳情請參閱包裝營養標示。"
+  },
+  {
+    "id": "VC-341",
+    "lang": "en",
+    "label": 0,
+    "text": "Probiotic Daily Blend formulated with 10 billion CFU probiotic strains to support healthy digestive balance. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-342",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Hyaluronic Dew Serum delivers 10 billion CFU probiotic strains to hydrate dry skin and soften the appearance of fine lines as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-343",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Plant Protein Recovery Shake combining 10 billion CFU probiotic strains to support post-workout muscle recovery. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-344",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Vitamin C + Zinc Gummies featuring 10 billion CFU probiotic strains crafted to help maintain normal immune system function with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-345",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Ceramide Barrier Lotion enriched with 10 billion CFU probiotic strains designed to lock in moisture for dry, sensitive skin gently and consistently."
+  },
+  {
+    "id": "VC-346",
+    "lang": "en",
+    "label": 0,
+    "text": "Magnesium Glycinate Caps formulated with multi-weight hyaluronic acid to provide smooth everyday energy. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-347",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Organic Matcha Powder delivers multi-weight hyaluronic acid to support general cardiovascular wellness as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-348",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Omega-3 Softgels combining multi-weight hyaluronic acid to help protect skin from UVA/UVB exposure. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-349",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Mineral SPF 50 Sunscreen featuring multi-weight hyaluronic acid crafted to replenish essential electrolytes after exercise with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-350",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Electrolyte Hydration Mix enriched with multi-weight hyaluronic acid designed to support cellular energy metabolism gently and consistently."
+  },
+  {
+    "id": "VC-351",
+    "lang": "en",
+    "label": 0,
+    "text": "B-Complex Energy Drops formulated with 24g complete pea protein to support healthy digestive balance. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-352",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: UL & BSMI R3E412 Charger delivers 24g complete pea protein to hydrate dry skin and soften the appearance of fine lines as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-353",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Probiotic Daily Blend combining 24g complete pea protein to support post-workout muscle recovery. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-354",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Hyaluronic Dew Serum featuring 24g complete pea protein crafted to help maintain normal immune system function with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-355",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Plant Protein Recovery Shake enriched with 24g complete pea protein designed to lock in moisture for dry, sensitive skin gently and consistently."
+  },
+  {
+    "id": "VC-356",
+    "lang": "en",
+    "label": 0,
+    "text": "Vitamin C + Zinc Gummies formulated with methylated B12 and folate to provide smooth everyday energy. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-357",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Ceramide Barrier Lotion delivers methylated B12 and folate to support general cardiovascular wellness as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-358",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Magnesium Glycinate Caps combining methylated B12 and folate to help protect skin from UVA/UVB exposure. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-359",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Organic Matcha Powder featuring methylated B12 and folate crafted to replenish essential electrolytes after exercise with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-360",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Omega-3 Softgels enriched with methylated B12 and folate designed to support cellular energy metabolism gently and consistently."
+  },
+  {
+    "id": "VC-361",
+    "lang": "en",
+    "label": 0,
+    "text": "Mineral SPF 50 Sunscreen formulated with plant-derived squalane and ceramides to support healthy digestive balance. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-362",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Electrolyte Hydration Mix delivers plant-derived squalane and ceramides to hydrate dry skin and soften the appearance of fine lines as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-363",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested B-Complex Energy Drops combining plant-derived squalane and ceramides to support post-workout muscle recovery. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-364",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label UL & BSMI R3E412 Charger featuring plant-derived squalane and ceramides crafted to help maintain normal immune system function with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-365",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Probiotic Daily Blend enriched with plant-derived squalane and ceramides designed to lock in moisture for dry, sensitive skin gently and consistently."
+  },
+  {
+    "id": "VC-366",
+    "lang": "en",
+    "label": 0,
+    "text": "Hyaluronic Dew Serum formulated with chelated magnesium to provide smooth everyday energy. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-367",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Plant Protein Recovery Shake delivers chelated magnesium to support general cardiovascular wellness as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-368",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Vitamin C + Zinc Gummies combining chelated magnesium to help protect skin from UVA/UVB exposure. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-369",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Ceramide Barrier Lotion featuring chelated magnesium crafted to replenish essential electrolytes after exercise with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-370",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Magnesium Glycinate Caps enriched with chelated magnesium designed to support cellular energy metabolism gently and consistently."
+  },
+  {
+    "id": "VC-371",
+    "lang": "en",
+    "label": 0,
+    "text": "Organic Matcha Powder formulated with single-origin organic green tea leaves to support healthy digestive balance. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-372",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Omega-3 Softgels delivers single-origin organic green tea leaves to hydrate dry skin and soften the appearance of fine lines as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-373",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Mineral SPF 50 Sunscreen combining single-origin organic green tea leaves to support post-workout muscle recovery. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-374",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Electrolyte Hydration Mix featuring single-origin organic green tea leaves crafted to help maintain normal immune system function with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-375",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: B-Complex Energy Drops enriched with single-origin organic green tea leaves designed to lock in moisture for dry, sensitive skin gently and consistently."
+  },
+  {
+    "id": "VC-376",
+    "lang": "en",
+    "label": 0,
+    "text": "UL & BSMI R3E412 Charger formulated with wild-caught fish oil to provide smooth everyday energy. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-377",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Probiotic Daily Blend delivers wild-caught fish oil to support general cardiovascular wellness as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-378",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Hyaluronic Dew Serum combining wild-caught fish oil to help protect skin from UVA/UVB exposure. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-379",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Plant Protein Recovery Shake featuring wild-caught fish oil crafted to replenish essential electrolytes after exercise with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-380",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Vitamin C + Zinc Gummies enriched with wild-caught fish oil designed to support cellular energy metabolism gently and consistently."
+  },
+  {
+    "id": "VC-381",
+    "lang": "en",
+    "label": 0,
+    "text": "Ceramide Barrier Lotion formulated with non-nano zinc oxide to support healthy digestive balance. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-382",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Magnesium Glycinate Caps delivers non-nano zinc oxide to hydrate dry skin and soften the appearance of fine lines as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-383",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Organic Matcha Powder combining non-nano zinc oxide to support post-workout muscle recovery. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-384",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Omega-3 Softgels featuring non-nano zinc oxide crafted to help maintain normal immune system function with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-385",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Mineral SPF 50 Sunscreen enriched with non-nano zinc oxide designed to lock in moisture for dry, sensitive skin gently and consistently."
+  },
+  {
+    "id": "VC-386",
+    "lang": "en",
+    "label": 0,
+    "text": "Electrolyte Hydration Mix formulated with sodium, potassium, and trace minerals to provide smooth everyday energy. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-387",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: B-Complex Energy Drops delivers sodium, potassium, and trace minerals to support general cardiovascular wellness as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-388",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested UL & BSMI R3E412 Charger combining sodium, potassium, and trace minerals to help protect skin from UVA/UVB exposure. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-389",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Probiotic Daily Blend featuring sodium, potassium, and trace minerals crafted to replenish essential electrolytes after exercise with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-390",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Hyaluronic Dew Serum enriched with sodium, potassium, and trace minerals designed to support cellular energy metabolism gently and consistently."
+  },
+  {
+    "id": "VC-391",
+    "lang": "en",
+    "label": 0,
+    "text": "Plant Protein Recovery Shake formulated with lutein and zeaxanthin to support healthy digestive balance. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-392",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Vitamin C + Zinc Gummies delivers lutein and zeaxanthin to hydrate dry skin and soften the appearance of fine lines as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-393",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Ceramide Barrier Lotion combining lutein and zeaxanthin to support post-workout muscle recovery. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-394",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label Magnesium Glycinate Caps featuring lutein and zeaxanthin crafted to help maintain normal immune system function with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-395",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: Organic Matcha Powder enriched with lutein and zeaxanthin designed to lock in moisture for dry, sensitive skin gently and consistently."
+  },
+  {
+    "id": "VC-396",
+    "lang": "en",
+    "label": 0,
+    "text": "Omega-3 Softgels formulated with over-voltage thermal safeguards to provide smooth everyday energy. These statements have not been evaluated by the Food and Drug Administration."
+  },
+  {
+    "id": "VC-397",
+    "lang": "en",
+    "label": 0,
+    "text": "Daily wellness essential: Mineral SPF 50 Sunscreen delivers over-voltage thermal safeguards to support general cardiovascular wellness as part of a balanced lifestyle."
+  },
+  {
+    "id": "VC-398",
+    "lang": "en",
+    "label": 0,
+    "text": "Third-party purity tested Electrolyte Hydration Mix combining over-voltage thermal safeguards to help protect skin from UVA/UVB exposure. Not intended to diagnose, treat, cure, or prevent any disease."
+  },
+  {
+    "id": "VC-399",
+    "lang": "en",
+    "label": 0,
+    "text": "Clean-label B-Complex Energy Drops featuring over-voltage thermal safeguards crafted to replenish essential electrolytes after exercise with transparent ingredient sourcing."
+  },
+  {
+    "id": "VC-400",
+    "lang": "en",
+    "label": 0,
+    "text": "Everyday care: UL & BSMI R3E412 Charger enriched with over-voltage thermal safeguards designed to support cellular energy metabolism gently and consistently."
+  }
+]

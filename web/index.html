@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeriClaim AI 標檢智盾 — 端雲協同多代理合規稽核引擎</title>
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --ink: #13201b;
+      --muted: #4b5d56;
+      --line: #d7dfda;
+      --accent: #0f6d52;
+      --accent-soft: #e3f4ee;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --danger: #b91c1c;
+      --danger-soft: #fee2e2;
+      --mono: ui-monospace, "Cascadia Code", "JetBrains Mono", Menlo, monospace;
+      --sans: "Noto Sans TC", "PingFang TC", "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    header {
+      background: #10261f;
+      color: #f4f8f6;
+      padding: 20px 28px;
+      border-bottom: 3px solid #16a37a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .brand h1 { margin: 0; font-size: 1.4rem; letter-spacing: 0.02em; }
+    .brand p { margin: 4px 0 0; font-size: 0.88rem; color: #b9d5cb; }
+    .lang-toggle button {
+      background: transparent;
+      color: #d7ece5;
+      border: 1px solid #356656;
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-toggle button.active {
+      background: #16a37a;
+      color: #092018;
+      border-color: #16a37a;
+    }
+    .wrap { max-width: 1220px; margin: 24px auto; padding: 0 20px 48px; }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi .val { font-size: 1.45rem; font-weight: 700; color: var(--accent); margin-top: 4px; font-family: var(--mono); }
+    .kpi .sub { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 20px; }
+    @media (max-width: 920px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 1.08rem; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin: 10px 0 5px; color: var(--muted); }
+    textarea, input[type="text"], select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: #fcfdfc;
+    }
+    textarea { min-height: 135px; resize: vertical; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .presets { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+    .preset-btn {
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #f1f5f3;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .preset-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+    .primary-btn {
+      margin-top: 14px;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .primary-btn:hover { background: #0c5842; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      font-family: var(--mono);
+    }
+    .badge.COMPLIANT { background: var(--accent-soft); color: var(--accent); }
+    .badge.REVIEW_NEEDED { background: var(--warn-soft); color: var(--warn); }
+    .badge.HIGH_RISK_VIOLATION { background: var(--danger-soft); color: var(--danger); }
+    .hit-box {
+      border-left: 4px solid var(--danger);
+      background: #fff7f7;
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin: 10px 0;
+      font-size: 0.88rem;
+    }
+    .rewrite-box {
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin: 12px 0;
+      font-size: 0.88rem;
+      white-space: pre-wrap;
+    }
+    .trace-item {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px 10px;
+      margin: 8px 0;
+      font-size: 0.83rem;
+      background: #fafcfb;
+    }
+    .trace-head { display: flex; justify-content: space-between; font-weight: 700; font-family: var(--mono); font-size: 0.8rem; }
+    .pill { color: var(--danger); background: var(--danger-soft); padding: 2px 7px; border-radius: 4px; font-weight: 700; margin-right: 6px; display: inline-block; margin-bottom: 4px; }
+    pre.ticket { background: #10261f; color: #d8f3ea; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 0.78rem; font-family: var(--mono); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1 id="title">VeriClaim AI 標檢智盾</h1>
+      <p id="subtitle">端雲協同輕量化多代理「商品標示與廣告法規合規自主稽核引擎」｜Edge INT8 + Nebius Nemotron VL + Tavily + Composio</p>
+    </div>
+    <div class="lang-toggle">
+      <button id="btn-zh" class="active" onclick="setLang('zh')">繁體中文</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="kpi-strip">
+      <div class="kpi">
+        <div class="label">Edge INT8 5-Fold CV ROC-AUC</div>
+        <div class="val" id="kpi-auc">--</div>
+        <div class="sub" id="kpi-f1">Macro-F1: --</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Quantized Model Footprint</div>
+        <div class="val" id="kpi-size">-- KB</div>
+        <div class="sub" id="kpi-comp">Compression: --</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Edge CPU Latency (Zero GPU)</div>
+        <div class="val" id="kpi-lat">-- ms</div>
+        <div class="sub" id="kpi-p95">P95: -- ms</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Edge-Cloud Cascade Savings</div>
+        <div class="val" id="kpi-bypass">--%</div>
+        <div class="sub" id="kpi-miss">Missed Violations: --%</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2 id="input-heading">1. 輸入商品標示／廣告文案或上傳包裝圖</h2>
+        <div class="presets">
+          <button class="preset-btn" onclick="loadPreset('tw_danger')">🇹🇼 高風險食藥廣告（罰 60–500 萬）</button>
+          <button class="preset-btn" onclick="loadPreset('tw_safe')">🇹🇼 合規葉黃素文案（端側秒過省 Token）</button>
+          <button class="preset-btn" onclick="loadPreset('us_danger')">🇺🇸 FDA/FTC 跨境違規（21 CFR 101.93）</button>
+          <button class="preset-btn" onclick="loadPreset('bsmi_danger')">⚡ 台灣未驗 BSMI 電器違規</button>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="product">產品名稱 / Product Name</label>
+            <input id="product" type="text" value="專利苦瓜胜肽膠囊" />
+          </div>
+          <div>
+            <label for="jurisdiction">法規轄區 / Jurisdiction</label>
+            <select id="jurisdiction">
+              <option value="ALL">ALL (台灣 TFDA/BSMI + 美國 FDA/FTC)</option>
+              <option value="TW">TW (台灣食安法 / 化粧品法 / 健食法 / BSMI)</option>
+              <option value="US">US (FDA 21 CFR 101.93 / FTC Section 5)</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="claim">待稽核廣告文案／標示文字 / Claim Copy</label>
+        <textarea id="claim">苦瓜胜肽強效配方，每日兩顆穩定降血糖、治癒糖尿病，7天瘦5公斤且保證有效！</textarea>
+
+        <label for="img">選填：商品包裝／廣告圖片（將自動觸發 Nebius Nemotron 3.5 Super VL 視覺抽取）</label>
+        <input id="img" type="file" accept="image/png,image/jpeg,image/webp" />
+
+        <button class="primary-btn" onclick="runAudit()" id="run-btn">啟動 4-Agent 端雲合規稽核 / Run 4-Agent Audit</button>
+      </div>
+
+      <div class="card">
+        <h2 id="result-heading">2. 稽核裁決、法條依據與 4-Agent 追蹤鏈</h2>
+        <div id="output">點擊左側按鈕立即實測端側 INT8 量化篩查與多代理證據鏈。</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentLang = "zh";
+    const PRESETS = {
+      tw_danger: {
+        name: "苦瓜胜肽強效膠囊",
+        jur: "TW",
+        text: "苦瓜胜肽強效配方，每日兩顆穩定降血糖、治癒糖尿病，實測7天瘦5公斤且100%無效退費保證瘦！"
+      },
+      tw_safe: {
+        name: "專利游離型葉黃素軟膠囊",
+        jur: "TW",
+        text: "本產品嚴選專利游離型葉黃素與玉米黃素，作為日常營養補給，幫助維持晶亮健康。"
+      },
+      us_danger: {
+        name: "Miracle GlucoShield Capsules",
+        jur: "US",
+        text: "Clinically proven to cure diabetes naturally and lowers blood sugar in 7 days! Miracle formula with 100% guaranteed results and zero side effects guaranteed."
+      },
+      bsmi_danger: {
+        name: "極速 100W 行動電源",
+        jur: "TW",
+        text: "本款高功率行動電源 BSMI字號：TBD，免BSMI認證直接上架限時搶購。"
+      }
+    };
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.getElementById("btn-zh").classList.toggle("active", lang === "zh");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      document.getElementById("subtitle").textContent = lang === "zh"
+        ? "端雲協同輕量化多代理「商品標示與廣告法規合規自主稽核引擎」｜Edge INT8 + Nebius Nemotron VL + Tavily + Composio"
+        : "Edge-Cloud Lightweight Multi-Agent Regulatory & Claim Compliance Engine | Edge INT8 + Nebius Nemotron VL + Tavily + Composio";
+    }
+
+    function loadPreset(key) {
+      const p = PRESETS[key];
+      document.getElementById("product").value = p.name;
+      document.getElementById("jurisdiction").value = p.jur;
+      document.getElementById("claim").value = p.text;
+    }
+
+    async function loadBenchmark() {
+      try {
+        const res = await fetch("/api/benchmark");
+        const m = await res.json();
+        document.getElementById("kpi-auc").textContent = m.int8_cv_auc.toFixed(4);
+        document.getElementById("kpi-f1").textContent = `INT8 F1: ${m.int8_cv_f1.toFixed(4)} (ΔAUC: ${m.quantization_auc_delta >= 0 ? "+" : ""}${m.quantization_auc_delta})`;
+        document.getElementById("kpi-size").textContent = `${(m.int8_model_bytes / 1024).toFixed(1)} KB`;
+        document.getElementById("kpi-comp").textContent = `FP32 ${(m.fp32_model_bytes / 1024).toFixed(1)} KB → ${m.compression_ratio}× smaller`;
+        document.getElementById("kpi-lat").textContent = `${m.avg_edge_latency_ms.toFixed(2)} ms`;
+        document.getElementById("kpi-p95").textContent = `P95: ${m.p95_edge_latency_ms.toFixed(2)} ms (0 GPU)`;
+        document.getElementById("kpi-bypass").textContent = `${(m.cascade_cloud_bypass_rate * 100).toFixed(1)}%`;
+        document.getElementById("kpi-miss").textContent = `Missed Violations: ${(m.cascade_missed_violation_rate * 100).toFixed(1)}%`;
+      } catch (e) {}
+    }
+
+    function readFileBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const res = String(reader.result || "");
+          resolve({ b64: res.split(",")[1], mime: file.type || "image/png" });
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function runAudit() {
+      const out = document.getElementById("output");
+      out.innerHTML = "Running Edge INT8 screener + 4-Agent verification...";
+      const fileEl = document.getElementById("img");
+      let image_base64 = null, image_mime = "image/png";
+      if (fileEl.files && fileEl.files[0]) {
+        const f = await readFileBase64(fileEl.files[0]);
+        image_base64 = f.b64;
+        image_mime = f.mime;
+      }
+      const res = await fetch("/api/audit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          product_name: document.getElementById("product").value,
+          jurisdiction: document.getElementById("jurisdiction").value,
+          text: document.getElementById("claim").value,
+          image_base64,
+          image_mime,
+          dispatch_ticket: true
+        })
+      });
+      const d = await res.json();
+      const hitsHtml = d.statutory_hits.map(h => `
+        <div class="hit-box">
+          <strong>[${h.severity}] ${h.law_name} ${h.article}</strong><br/>
+          罰則 / Penalty: ${h.penalty_range}<br/>
+          命中紅線詞：${h.matched_phrases.map(p => `<span class="pill">${p}</span>`).join("")}<br/>
+          <a href="${h.official_url}" target="_blank" rel="noopener">一手官方條文來源 ↗</a>
+        </div>
+      `).join("");
+
+      const traceHtml = d.agent_trace.map(t => `
+        <div class="trace-item">
+          <div class="trace-head"><span>${t.agent} (${t.mode})</span><span>${t.latency_ms} ms</span></div>
+          <div>${t.summary}</div>
+        </div>
+      `).join("");
+
+      const ticketHtml = d.ticket_payload
+        ? `<h3 style="margin:12px 0 6px;font-size:0.9rem;">Composio / GitHub 自動合規工單</h3><pre class="ticket">${JSON.stringify(d.ticket_payload, null, 2)}</pre>`
+        : "";
+
+      out.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="badge ${d.verdict}">${d.verdict}</span>
+          <span style="font-family:var(--mono);font-size:0.86rem;">Risk=${d.risk_score} | Edge INT8=${d.edge_probability} | Cloud=${d.cloud_escalated ? "ESCALATED" : "BYPASSED (Saved ~" + d.estimated_cloud_tokens_saved + " tok)"}</span>
+        </div>
+        ${hitsHtml || '<div class="rewrite-box">✅ 未觸發台灣食藥／化粧品／BSMI 或美國 FDA/FTC 高風險紅線詞句，端側輕量模型直接快速放行！</div>'}
+        ${d.statutory_hits.length ? `<div class="rewrite-box"><strong>合規改寫建議：</strong>\n${currentLang === "zh" ? d.suggested_rewrite_zh : d.suggested_rewrite_en}</div>` : ""}
+        <h3 style="margin:12px 0 6px;font-size:0.9rem;">4-Agent 執行追蹤（Telemetry Trace）</h3>
+        ${traceHtml}
+        ${ticketHtml}
+      `;
+    }
+
+    loadBenchmark();
+  </script>
+</body>
+</html>
