@@ -57,9 +57,13 @@ def health() -> dict[str, Any]:
     return {
         "status": "ok",
         "engine": "VeriClaim AI (標檢智盾)",
+        "version": "3.0.0",
         "edge_model_vocab": len(_SCREENER.vocab),
         "edge_model_bytes": ARTIFACT_PATH.stat().st_size if ARTIFACT_PATH.exists() else 0,
         "nebius_vlm_configured": bool(_ORCHESTRATOR.nebius_api_key),
+        "vlm_model": _ORCHESTRATOR.vlm_model,
+        "vlm_base_url": _ORCHESTRATOR.vlm_base_url,
+        "vision_backend": _ORCHESTRATOR.vision_backend,
         "tavily_configured": bool(_ORCHESTRATOR.tavily_api_key),
         "non_chinese_stack_verified": True,
     }

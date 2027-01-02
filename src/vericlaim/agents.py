@@ -2,7 +2,9 @@
 
 100% Non-Chinese Open-Source & Cloud Stack (compliant with MOEA Best AI Awards Rule 9(2)7):
 - Agent 1: EdgeCascadeRouterAgent (local INT8 quantized model, < 2ms CPU, zero GPU)
-- Agent 2: VisionClaimExtractorAgent (Nebius Token Factory / NVIDIA Nemotron 3.5 Super VL)
+- Agent 2: VisionClaimExtractorAgent (provider-agnostic non-Chinese vision extraction:
+  OpenAI-compatible endpoint / local HuggingFace VLM such as Phi-4-multimodal or SmolVLM2 /
+  Tesseract chi_tra+eng OCR fallback — decoupled from any single paid vendor)
 - Agent 3: RegulatoryFactCheckAgent (Tavily Live Search API + Taiwan/US Statutory Engine)
 - Agent 4: RedlineAndActionAgent (Safe Rewrite + Composio / GitHub Compliance Ticket Dispatch)
 """
@@ -11,10 +13,12 @@ from __future__ import annotations
 
 import base64
 import dataclasses
+import io
 import os
 import re
+import shutil
 import time
-from typing import Any
+from typing import Any, Callable
 
 import httpx
 
@@ -23,7 +27,31 @@ from .law_kb import check_permits_and_disclaimers, scan_statutory_rules
 
 NEBIUS_BASE_URL = "https://api.tokenfactory.nebius.com/v1"
 NEBIUS_DEFAULT_VLM = "nvidia/Nemotron-3.5-Super-VL"
+LOCAL_DEFAULT_VLM = "microsoft/Phi-4-multimodal-instruct"
 TAVILY_SEARCH_URL = "https://api.tavily.com/search"
+
+import json
+import pathlib
+
+_POLICY_PATH = pathlib.Path(__file__).resolve().parents[2] / "data" / "forbidden_origins.json"
+
+
+def _load_forbidden_tokens() -> tuple[str, ...]:
+    if not _POLICY_PATH.exists():
+        return ()
+    data = json.loads(_POLICY_PATH.read_text(encoding="utf-8"))
+    return tuple(str(x).lower() for x in data.get("forbidden_substrings", []))
+
+
+FORBIDDEN_ORIGIN_TOKENS = _load_forbidden_tokens()
+
+
+def assert_non_chinese_model_id(model_id: str) -> None:
+    """Enforce MOEA Best AI Awards Rule 9(2)7 before calling any remote or local model."""
+    low = (model_id or "").lower()
+    for bad in FORBIDDEN_ORIGIN_TOKENS:
+        if bad in low:
+            raise ValueError(f"Blocked forbidden model/backend reference '{bad}' in '{model_id}' (Rule 9(2)7).")
 
 
 @dataclasses.dataclass
@@ -92,42 +120,43 @@ class VeriClaimOrchestrator:
         nebius_api_key: str | None = None,
         tavily_api_key: str | None = None,
         nebius_model: str = NEBIUS_DEFAULT_VLM,
+        vlm_base_url: str | None = None,
+        vlm_api_key: str | None = None,
+        vlm_model: str | None = None,
+        vision_backend: str = "auto",  # "auto" | "openai_compat" | "tesseract" | "custom" | "none"
+        vision_extractor_fn: Callable[[bytes, str], str] | None = None,
     ) -> None:
         self.screener = screener
         self.cascade_threshold = cascade_threshold
         self.nebius_api_key = nebius_api_key if nebius_api_key is not None else os.environ.get("NEBIUS_API_KEY", "")
         self.tavily_api_key = tavily_api_key if tavily_api_key is not None else os.environ.get("TAVILY_API_KEY", "")
         self.nebius_model = os.environ.get("NEBIUS_VLM_MODEL", nebius_model)
+        self.vlm_base_url = (
+            vlm_base_url
+            if vlm_base_url is not None
+            else os.environ.get("VLM_BASE_URL", NEBIUS_BASE_URL)
+        ).rstrip("/")
+        self.vlm_api_key = (
+            vlm_api_key
+            if vlm_api_key is not None
+            else os.environ.get("VLM_API_KEY", self.nebius_api_key)
+        )
+        self.vlm_model = (
+            vlm_model
+            if vlm_model is not None
+            else os.environ.get("VLM_MODEL", self.nebius_model)
+        )
+        assert_non_chinese_model_id(self.vlm_model)
+        self.vision_backend = vision_backend
+        self.vision_extractor_fn = vision_extractor_fn
 
-    def _agent2_vision_extract(self, req: AuditRequest) -> tuple[str, AgentStepTrace]:
-        t0 = time.perf_counter()
-        if not req.image_base64:
-            dt = (time.perf_counter() - t0) * 1000.0
-            return req.text, AgentStepTrace(
-                agent="VisionClaimExtractorAgent",
-                mode="text_passthrough",
-                latency_ms=round(dt, 2),
-                summary="No image attached; using submitted text directly.",
-                details={"chars": len(req.text)},
-            )
-
-        if not self.nebius_api_key:
-            dt = (time.perf_counter() - t0) * 1000.0
-            return req.text, AgentStepTrace(
-                agent="VisionClaimExtractorAgent",
-                mode="offline_no_nebius_key",
-                latency_ms=round(dt, 2),
-                summary="Image received, but NEBIUS_API_KEY is unset; proceeding with supplied text only.",
-                details={"model_target": self.nebius_model, "image_bytes": len(base64.b64decode(req.image_base64))},
-            )
-
-        # Real Nebius Token Factory OpenAI-compatible Vision call (NVIDIA Nemotron 3.5 Super VL)
-        headers = {
-            "Authorization": f"Bearer {self.nebius_api_key}",
-            "Content-Type": "application/json",
-        }
+    def _run_openai_compat_vision(self, req: AuditRequest) -> str:
+        assert_non_chinese_model_id(self.vlm_model)
+        headers = {"Content-Type": "application/json"}
+        if self.vlm_api_key:
+            headers["Authorization"] = f"Bearer {self.vlm_api_key}"
         payload = {
-            "model": self.nebius_model,
+            "model": self.vlm_model,
             "temperature": 0.1,
             "max_tokens": 512,
             "messages": [
@@ -135,7 +164,7 @@ class VeriClaimOrchestrator:
                     "role": "system",
                     "content": (
                         "Extract verbatim all marketing claims, efficacy statements, ingredient highlights, "
-                        "and permit/certification numbers (TFDA, BSMI, NCC, FDA) visible in the product image."
+                        "disclaimers, and permit/certification numbers (TFDA, BSMI, NCC, FDA) visible in the product image."
                     ),
                 },
                 {
@@ -150,30 +179,123 @@ class VeriClaimOrchestrator:
                 },
             ],
         }
-        try:
-            with httpx.Client(timeout=35.0) as client:
-                resp = client.post(f"{NEBIUS_BASE_URL}/chat/completions", headers=headers, json=payload)
-                resp.raise_for_status()
-                data = resp.json()
-            extracted = data["choices"][0]["message"]["content"].strip()
-            combined = f"{req.text}\n[Vision OCR]: {extracted}".strip() if req.text else extracted
-            dt = (time.perf_counter() - t0) * 1000.0
-            return combined, AgentStepTrace(
-                agent="VisionClaimExtractorAgent",
-                mode="nebius_token_factory_live",
-                latency_ms=round(dt, 2),
-                summary=f"Extracted visual claims via {self.nebius_model}.",
-                details={"model": self.nebius_model, "extracted_chars": len(extracted)},
-            )
-        except Exception as exc:
+        with httpx.Client(timeout=45.0) as client:
+            resp = client.post(f"{self.vlm_base_url}/chat/completions", headers=headers, json=payload)
+            resp.raise_for_status()
+            data = resp.json()
+        return str(data["choices"][0]["message"]["content"]).strip()
+
+    def _run_tesseract_ocr(self, image_bytes: bytes) -> str:
+        import pytesseract  # type: ignore[import-not-found]
+        from PIL import Image
+
+        with Image.open(io.BytesIO(image_bytes)) as img:
+            rgb = img.convert("RGB")
+            return str(pytesseract.image_to_string(rgb, lang="chi_tra+eng")).strip()
+
+    def _agent2_vision_extract(self, req: AuditRequest) -> tuple[str, AgentStepTrace]:
+        t0 = time.perf_counter()
+        if not req.image_base64:
             dt = (time.perf_counter() - t0) * 1000.0
             return req.text, AgentStepTrace(
                 agent="VisionClaimExtractorAgent",
-                mode="nebius_api_error_fallback",
+                mode="text_passthrough",
                 latency_ms=round(dt, 2),
-                summary=f"Nebius API error ({type(exc).__name__}); safely fell back to text input.",
-                details={"error": str(exc)[:200]},
+                summary="No image attached; using submitted text directly.",
+                details={"chars": len(req.text)},
             )
+
+        image_bytes = base64.b64decode(req.image_base64)
+        backend = self.vision_backend
+
+        # 1) Custom pluggable non-Chinese VLM (e.g., Colab/local Phi-4-multimodal or SmolVLM2)
+        if self.vision_extractor_fn is not None and backend in ("auto", "custom", "local_vlm"):
+            try:
+                extracted = self.vision_extractor_fn(image_bytes, req.image_mime).strip()
+                combined = f"{req.text}\n[Vision OCR]: {extracted}".strip() if req.text else extracted
+                dt = (time.perf_counter() - t0) * 1000.0
+                return combined, AgentStepTrace(
+                    agent="VisionClaimExtractorAgent",
+                    mode="local_open_vlm_live",
+                    latency_ms=round(dt, 2),
+                    summary=f"Extracted visual claims via non-Chinese open VLM ({self.vlm_model}).",
+                    details={"model": self.vlm_model, "extracted_chars": len(extracted), "image_bytes": len(image_bytes)},
+                )
+            except Exception as exc:
+                dt = (time.perf_counter() - t0) * 1000.0
+                return req.text, AgentStepTrace(
+                    agent="VisionClaimExtractorAgent",
+                    mode="local_vlm_error_fallback",
+                    latency_ms=round(dt, 2),
+                    summary=f"Local VLM error ({type(exc).__name__}); safely fell back to text input.",
+                    details={"error": str(exc)[:240]},
+                )
+
+        # 2) OpenAI-compatible remote/self-hosted VLM (Nebius, vLLM, Colab tunnel, Ollama)
+        has_openai_compat = bool(self.vlm_api_key) or (
+            self.vlm_base_url != NEBIUS_BASE_URL and bool(self.vlm_base_url)
+        )
+        if backend in ("auto", "openai_compat", "nebius") and has_openai_compat:
+            try:
+                extracted = self._run_openai_compat_vision(req)
+                combined = f"{req.text}\n[Vision OCR]: {extracted}".strip() if req.text else extracted
+                dt = (time.perf_counter() - t0) * 1000.0
+                mode = (
+                    "nebius_token_factory_live"
+                    if self.vlm_base_url == NEBIUS_BASE_URL
+                    else "openai_compat_vlm_live"
+                )
+                return combined, AgentStepTrace(
+                    agent="VisionClaimExtractorAgent",
+                    mode=mode,
+                    latency_ms=round(dt, 2),
+                    summary=f"Extracted visual claims via {self.vlm_model} ({self.vlm_base_url}).",
+                    details={"model": self.vlm_model, "base_url": self.vlm_base_url, "extracted_chars": len(extracted)},
+                )
+            except Exception as exc:
+                dt = (time.perf_counter() - t0) * 1000.0
+                return req.text, AgentStepTrace(
+                    agent="VisionClaimExtractorAgent",
+                    mode="vlm_api_error_fallback",
+                    latency_ms=round(dt, 2),
+                    summary=f"VLM API error ({type(exc).__name__}); safely fell back to text input.",
+                    details={"error": str(exc)[:240], "base_url": self.vlm_base_url},
+                )
+
+        # 3) Non-Chinese Tesseract OCR fallback (HP/Google USA, Apache 2.0, chi_tra+eng)
+        if backend in ("auto", "tesseract") and shutil.which("tesseract"):
+            try:
+                extracted = self._run_tesseract_ocr(image_bytes)
+                combined = f"{req.text}\n[Tesseract OCR]: {extracted}".strip() if req.text else extracted
+                dt = (time.perf_counter() - t0) * 1000.0
+                return combined, AgentStepTrace(
+                    agent="VisionClaimExtractorAgent",
+                    mode="tesseract_ocr_fallback",
+                    latency_ms=round(dt, 2),
+                    summary="Extracted packaging text via local Tesseract chi_tra+eng OCR (Apache 2.0).",
+                    details={"engine": "tesseract", "lang": "chi_tra+eng", "extracted_chars": len(extracted)},
+                )
+            except Exception as exc:
+                dt = (time.perf_counter() - t0) * 1000.0
+                return req.text, AgentStepTrace(
+                    agent="VisionClaimExtractorAgent",
+                    mode="tesseract_error_fallback",
+                    latency_ms=round(dt, 2),
+                    summary=f"Tesseract OCR error ({type(exc).__name__}); safely fell back to text input.",
+                    details={"error": str(exc)[:240]},
+                )
+
+        dt = (time.perf_counter() - t0) * 1000.0
+        return req.text, AgentStepTrace(
+            agent="VisionClaimExtractorAgent",
+            mode="offline_no_vision_backend",
+            latency_ms=round(dt, 2),
+            summary=(
+                "Image received, but no vision backend (VLM_API_KEY / VLM_BASE_URL / local VLM / Tesseract) "
+                "is configured; proceeding with supplied text only."
+            ),
+            details={"model_target": self.vlm_model, "image_bytes": len(image_bytes)},
+        )
 
     def _agent3_live_tavily_check(
         self, query_phrases: list[str], jurisdiction: str

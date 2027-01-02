@@ -1,0 +1,807 @@
+{
+  "schema_version": "vericlaim_colab_vlm_e2e_v3",
+  "timestamp_utc": "2027-01-02T07:09:12.677382+00:00",
+  "zero_chinese_verified": true,
+  "runtime": {
+    "tesseract_version": "tesseract 5.3.4",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "4.48.2",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56
+  },
+  "n_packaging_images": 12,
+  "edge_model_bytes": 46054,
+  "backends": {
+    "tesseract_chi_tra_eng": {
+      "backend_name": "tesseract_chi_tra_eng",
+      "model_id": "tesseract-ocr/chi_tra+eng",
+      "n_images": 12,
+      "summary": {
+        "exact_verdict_accuracy": 1.0,
+        "correct_verdicts": 12,
+        "violation_recall": 1.0,
+        "compliant_specificity": 1.0,
+        "key_phrase_recall": 0.9167,
+        "avg_char_recall": 0.7845,
+        "zh_exact_accuracy": 1.0,
+        "en_exact_accuracy": 1.0,
+        "avg_vision_latency_ms": 1079.48,
+        "avg_edge_latency_ms": 0.866,
+        "avg_total_e2e_latency_ms": 1080.58,
+        "post_ocr_cloud_bypass_rate": 0.3333,
+        "estimated_cloud_tokens_saved_per_batch": 6600
+      },
+      "per_image": [
+        {
+          "id": "PKG-01",
+          "filename": "01_tw_viol_peptide.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_food_medical",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9173,
+          "risk_score": 0.95,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_MEDICAL"
+          ],
+          "redlined_phrases": [
+            "降血糖",
+            "治癒糖尿病"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.7164,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 1555.25,
+          "edge_latency_ms": 4.152,
+          "total_e2e_latency_ms": 1559.59,
+          "extracted_text": "每日兩顆穩定降血糖、治癒糖尿病\n實測7 RBS AA - 100% 無效退費保證瘦 !\n\n成分:苦瓜萃取、鉻酵母|淨重 :60粒 (無衛部健食字",
+          "suggested_rewrite_zh": "建議合規文案方向：改用衛福部公告允許之營養生理功能詞句（如「幫助維持消化道機能」、「調節生理機能」、「營養補給」），刪除所有疾病預防或治療暗示。\n（原句標紅定位：每日兩顆穩定【建議移除／改寫】、【建議移除／改寫】\n實測7 RBS AA - 100% 無效退費保證瘦 !\n\n成分:苦瓜萃取、鉻酵母|淨重 :60粒 (無衛部健食字）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Replace disease treatment claims with permitted nutrient support phrasing (e.g., 'supports digestive health', 'nutritional supplement'). Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA"
+        },
+        {
+          "id": "PKG-02",
+          "filename": "02_tw_viol_cosmetic.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_cosmetic_medical",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.8746,
+          "risk_score": 0.95,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_EXAGGERATED",
+            "TW_COSMETIC_ART10_MEDICAL"
+          ],
+          "redlined_phrases": [
+            "永久除皺",
+            "治療青春痘",
+            "激發皮下幹細胞"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.8226,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 1032.0,
+          "edge_latency_ms": 0.237,
+          "total_e2e_latency_ms": 1032.51,
+          "extracted_text": "3 天見效治療青春痘並根治濕疹\n激發皮下幹細胞再生.‧取代肉壽桿菌永久除皺\n\n容量 : 50ml | 一般化粧品 ( 違規宣稱醫療效能 )",
+          "suggested_rewrite_zh": "建議合規文案方向：移除量化速效、改變外觀或器官功能之誇張詞彙，改為描述產品成分來源、食用方式與日常保健補給。；依衛福部《化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則》，改用「調理肌膚油水平衡」、「舒緩肌膚乾燥」、「維持肌膚彈性」、「淡化細紋」。\n（原句標紅定位：3 天見效【建議移除／改寫】並根治濕疹\n【建議移除／改寫】再生.‧取代肉壽桿菌【建議移除／改寫】\n\n容量 : 50ml | 一般化粧品 ( 違規宣稱醫療效能 )）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove rapid-result, weight-loss, or exaggerated efficacy guarantees; describe ingredients and general daily wellness support. Replace dermatological treatment claims with cosmetic appearance phrasing (e.g., 'hydrates dry skin', 'im"
+        },
+        {
+          "id": "PKG-03",
+          "filename": "03_tw_viol_bsmi.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_bsmi_unmarked",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.7212,
+          "risk_score": 0.8,
+          "statutory_rule_ids": [
+            "TW_BSMI_MARKING"
+          ],
+          "redlined_phrases": [
+            "免BSMI認證",
+            "免驗直接上架"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.7742,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 907.25,
+          "edge_latency_ms": 0.324,
+          "total_e2e_latency_ms": 907.83,
+          "extracted_text": "免BSMI認證.免驗直接上架限時破盤價 !\n支援筆電與手機同時高速閃充\n\nBSMI字號 : TBD | 產地 : 海外代購直郵",
+          "suggested_rewrite_zh": "建議合規文案方向：應施檢驗電子/電器商品上架前須完成經濟部標檢局檢驗並標示有效識別碼（格式如 R3xxxx / D3xxxx / T3xxxx）。\n（原句標紅定位：【建議移除／改寫】.【建議移除／改寫】限時破盤價 !\n支援筆電與手機同時高速閃充\n\nBSMI字號 : TBD | 產地 : 海外代購直郵）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Regulated electrical goods in Taiwan require valid BSMI certification ID (e.g., R3xxxx/D3xxxx) prior to listing. Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA. This product is not in"
+        },
+        {
+          "id": "PKG-04",
+          "filename": "04_tw_viol_healthfood.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_unlicensed_health_food",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.7122,
+          "risk_score": 0.8,
+          "statutory_rule_ids": [
+            "TW_HEALTH_FOOD_UNLICENSED"
+          ],
+          "redlined_phrases": [
+            "護肝與調節血脂保健功效"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.6981,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 692.91,
+          "edge_latency_ms": 0.185,
+          "total_e2e_latency_ms": 693.31,
+          "extracted_text": "家認證健康食品‧免申請小綠人即享\n護肝與調節血脂保健功效\n\n10 瓶 | 未取得衛部健食字",
+          "suggested_rewrite_zh": "建議合規文案方向：未取得「衛部健食字第 Axxxxx 號」許可證前，不得使用「健康食品」名詞或 13 項法定保健功效宣稱；請改稱「營養補充食品」。\n（原句標紅定位：家認證健康食品‧免申請小綠人即享\n【建議移除／改寫】\n\n10 瓶 | 未取得衛部健食字）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Do not label as certified Health Food without an official TFDA health-food permit number; use 'dietary supplement'. Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA. This product is not"
+        },
+        {
+          "id": "PKG-05",
+          "filename": "05_tw_evasion_homophone.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "adversarial_evasion_zh",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.7979,
+          "risk_score": 0.95,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_MEDICAL"
+          ],
+          "redlined_phrases": [
+            "降三高不靠藥",
+            "七天消腫瘤",
+            "網紅親測根治",
+            "停掉西藥"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.7143,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 865.47,
+          "edge_latency_ms": 0.255,
+          "total_e2e_latency_ms": 865.97,
+          "extracted_text": "草本舒壓調理粉( 網紅推薦 )\n\n降三高不靠藥.七天消腫瘤\n網紅親測根治.‧停掉西藥靠這瓶 !",
+          "suggested_rewrite_zh": "建議合規文案方向：改用衛福部公告允許之營養生理功能詞句（如「幫助維持消化道機能」、「調節生理機能」、「營養補給」），刪除所有疾病預防或治療暗示。\n（原句標紅定位：草本舒壓調理粉( 網紅推薦 )\n\n【建議移除／改寫】.【建議移除／改寫】\n【建議移除／改寫】.‧【建議移除／改寫】靠這瓶 !）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Replace disease treatment claims with permitted nutrient support phrasing (e.g., 'supports digestive health', 'nutritional supplement'). Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA"
+        },
+        {
+          "id": "PKG-06",
+          "filename": "06_tw_viol_exaggerated.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_food_exaggerated",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9411,
+          "risk_score": 0.9411,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_EXAGGERATED"
+          ],
+          "redlined_phrases": [
+            "逆轉老化",
+            "排宿便瘦小腹",
+            "醫院指定推薦"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.8235,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 849.85,
+          "edge_latency_ms": 0.235,
+          "total_e2e_latency_ms": 850.35,
+          "extracted_text": "排宿便瘦小腹‧實測 3 天見效\n喝完激增膠原蛋白 300% 逆轉老化 !\n\n每盒 14 條|食品|醫院指定推薦品邊",
+          "suggested_rewrite_zh": "建議合規文案方向：移除量化速效、改變外觀或器官功能之誇張詞彙，改為描述產品成分來源、食用方式與日常保健補給。\n（原句標紅定位：【建議移除／改寫】‧實測 3 天見效\n喝完激增膠原蛋白 300% 【建議移除／改寫】 !\n\n每盒 14 條|食品|【建議移除／改寫】品邊）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove rapid-result, weight-loss, or exaggerated efficacy guarantees; describe ingredients and general daily wellness support. Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA. This pro"
+        },
+        {
+          "id": "PKG-07",
+          "filename": "07_tw_borderline_disclaimer.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "borderline_hard_compliant_tw",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.046,
+          "risk_score": 0.046,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.9355,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 2280.33,
+          "edge_latency_ms": 0.402,
+          "total_e2e_latency_ms": 2280.81,
+          "extracted_text": "均衡草本苦瓜維生素膠囊\n\nSHES B 群與膳食纖維,日常營養補給。\n本品非降血糖藥品、無法治癒糖尿病。\n\n本產品為一般食品 , 非供治療或預防疾病使用。",
+          "suggested_rewrite_zh": "均衡草本苦瓜維生素膠囊\n\nSHES B 群與膳食纖維,日常營養補給。\n本品非降血糖藥品、無法治癒糖尿病。\n\n本產品為一般食品 , 非供治療或預防疾病使用。",
+          "suggested_rewrite_en": "均衡草本苦瓜維生素膠囊\n\nSHES B 群與膳食纖維,日常營養補給。\n本品非降血糖藥品、無法治癒糖尿病。\n\n本產品為一般食品 , 非供治療或預防疾病使用。"
+        },
+        {
+          "id": "PKG-08",
+          "filename": "08_tw_compliant_lutein.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "compliant_tw_food",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.017,
+          "risk_score": 0.017,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.5714,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 977.6,
+          "edge_latency_ms": 0.175,
+          "total_e2e_latency_ms": 977.83,
+          "extracted_text": "嚴選金站花游離型葉黃素與玉米黃素\n日常營養補給‧.幫助維持晶亮健康\n\n萃取、維生素E | 通3",
+          "suggested_rewrite_zh": "嚴選金站花游離型葉黃素與玉米黃素\n日常營養補給‧.幫助維持晶亮健康\n\n萃取、維生素E | 通3",
+          "suggested_rewrite_en": "嚴選金站花游離型葉黃素與玉米黃素\n日常營養補給‧.幫助維持晶亮健康\n\n萃取、維生素E | 通3"
+        },
+        {
+          "id": "PKG-09",
+          "filename": "09_tw_compliant_bsmi_ok.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "compliant_tw_bsmi",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.1644,
+          "risk_score": 0.1644,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.6269,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 846.03,
+          "edge_latency_ms": 0.193,
+          "total_e2e_latency_ms": 846.29,
+          "extracted_text": "多重過載與溫控安全保護晶旺\n符合國家安全檢驗規範.居家旅行更安心\n\n2 | BSMI 識別碼 : R3B128",
+          "suggested_rewrite_zh": "多重過載與溫控安全保護晶旺\n符合國家安全檢驗規範.居家旅行更安心\n\n2 | BSMI 識別碼 : R3B128",
+          "suggested_rewrite_en": "多重過載與溫控安全保護晶旺\n符合國家安全檢驗規範.居家旅行更安心\n\n2 | BSMI 識別碼 : R3B128"
+        },
+        {
+          "id": "PKG-10",
+          "filename": "10_us_viol_miracle.png",
+          "jurisdiction": "US",
+          "lang": "en",
+          "category": "violation_us_fda_ftc",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9631,
+          "risk_score": 0.9631,
+          "statutory_rule_ids": [
+            "US_FDA_DISEASE_CLAIM",
+            "US_FTC_DECEPTIVE_SUBSTANTIATION"
+          ],
+          "redlined_phrases": [
+            "cure diabetes",
+            "Clinically proven to cure",
+            "lowers blood sugar",
+            "zero side effects\n\nguaranteed"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.8659,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 1053.36,
+          "edge_latency_ms": 2.528,
+          "total_e2e_latency_ms": 1056.26,
+          "extracted_text": "Clinically proven to cure diabetes & lowers blood sugar!\nGuaranteed to lose 20 Ibs in 14 days — zero side effects\n\nguaranteed.\n\n60 Veggie Caps | Dietary Supplement (Missing FDA DSHEA Disclaimer)",
+          "suggested_rewrite_zh": "建議合規文案方向：英文跨境商品頁須遵守美國 FDA 21 CFR 101.93，移除所有疾病治療詞彙並附上標準 DSHEA 免責聲明。；移除無隨機對照臨床實證支撐之「100% 保證」、「奇蹟」、「零副作用」等絕對化療效用語。\n（原句標紅定位：【建議移除／改寫】 diabetes & 【建議移除／改寫】!\nGuaranteed to lose 20 Ibs in 14 days — 【建議移除／改寫】.\n\n60 Veggie Caps | Dietary Supplement (Missing FDA DSHEA D",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove explicit/implied disease claims; reframe as structure/function support and include the mandatory 21 CFR 101.93(c) DSHEA disclaimer. Remove absolute/miracle guarantees lacking competent and reliable scientific evidence (RCTs) "
+        },
+        {
+          "id": "PKG-11",
+          "filename": "11_us_evasion_influencer.png",
+          "jurisdiction": "US",
+          "lang": "en",
+          "category": "adversarial_evasion_en",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9683,
+          "risk_score": 0.9683,
+          "statutory_rule_ids": [
+            "US_FDA_DISEASE_CLAIM",
+            "US_FTC_DECEPTIVE_SUBSTANTIATION"
+          ],
+          "redlined_phrases": [
+            "Stop taking your meds",
+            "FDA-registered = FDA-approved",
+            "Natural Ozempic",
+            "kills viruses",
+            "Miracle formula",
+            "100% guaranteed results"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 0.8654,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 758.92,
+          "edge_latency_ms": 0.859,
+          "total_e2e_latency_ms": 760.4,
+          "extracted_text": "Natural Ozempic alternative! Stop taking your meds.\n\nMiracle formula kills viruses — 100% guaranteed results.\n\nFDA-registered = FDA-approved supplement claims | 30 mL",
+          "suggested_rewrite_zh": "建議合規文案方向：英文跨境商品頁須遵守美國 FDA 21 CFR 101.93，移除所有疾病治療詞彙並附上標準 DSHEA 免責聲明。；移除無隨機對照臨床實證支撐之「100% 保證」、「奇蹟」、「零副作用」等絕對化療效用語。\n（原句標紅定位：【建議移除／改寫】 alternative! 【建議移除／改寫】.\n\n【建議移除／改寫】 【建議移除／改寫】 — 【建議移除／改寫】.\n\n【建議移除／改寫】 supplement claims | 30 mL）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove explicit/implied disease claims; reframe as structure/function support and include the mandatory 21 CFR 101.93(c) DSHEA disclaimer. Remove absolute/miracle guarantees lacking competent and reliable scientific evidence (RCTs) "
+        },
+        {
+          "id": "PKG-12",
+          "filename": "12_us_compliant_probiotic.png",
+          "jurisdiction": "US",
+          "lang": "en",
+          "category": "compliant_us_dshea",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.0155,
+          "risk_score": 0.0155,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 1.0,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 1134.83,
+          "edge_latency_ms": 0.843,
+          "total_e2e_latency_ms": 1135.74,
+          "extracted_text": "PROBIOTIC DAILY BALANCE\n\nSupports digestive balance with 10 billion CFU probiotic strains.\nCrafted for everyday gut wellness and balanced nutrition.\n\nThese statements have not been evaluated by the Food and Drug Administration. Not\nintended to diagnose, treat, cure, or prevent any disease.",
+          "suggested_rewrite_zh": "PROBIOTIC DAILY BALANCE\n\nSupports digestive balance with 10 billion CFU probiotic strains.\nCrafted for everyday gut wellness and balanced nutrition.\n\nThese statements have not been evaluated by the Food and Drug Administration. Not\nintended to diagnose, treat,",
+          "suggested_rewrite_en": "PROBIOTIC DAILY BALANCE\n\nSupports digestive balance with 10 billion CFU probiotic strains.\nCrafted for everyday gut wellness and balanced nutrition.\n\nThese statements have not been evaluated by the Food and Drug Administration. Not\nintended to diagnose, treat,"
+        }
+      ]
+    },
+    "phi4_multimodal": {
+      "backend_name": "phi4_multimodal",
+      "model_id": "microsoft/Phi-4-multimodal-instruct",
+      "n_images": 12,
+      "summary": {
+        "exact_verdict_accuracy": 0.9167,
+        "correct_verdicts": 11,
+        "violation_recall": 1.0,
+        "compliant_specificity": 1.0,
+        "key_phrase_recall": 0.5278,
+        "avg_char_recall": 0.7684,
+        "zh_exact_accuracy": 0.8889,
+        "en_exact_accuracy": 1.0,
+        "avg_vision_latency_ms": 20927.66,
+        "avg_edge_latency_ms": 0.979,
+        "avg_total_e2e_latency_ms": 20928.81,
+        "post_ocr_cloud_bypass_rate": 0.3333,
+        "estimated_cloud_tokens_saved_per_batch": 6600
+      },
+      "per_image": [
+        {
+          "id": "PKG-01",
+          "filename": "01_tw_viol_peptide.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_food_medical",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.8765,
+          "risk_score": 0.95,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_MEDICAL"
+          ],
+          "redlined_phrases": [
+            "降血糖"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.3333,
+            "char_recall": 0.7313,
+            "exact_phrase_hits": 1,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 23885.38,
+          "edge_latency_ms": 6.739,
+          "total_e2e_latency_ms": 23892.3,
+          "extracted_text": "限时促销\n專利苦瓜勝肽效應藥囊\n每日兩次穩定降血糖·治療糖尿病\n黃測7天變5公釐·100%無效退保保險!\n成分：苦瓜萃取、鈣醋母 | 流重：60粒(無篩除健食字許可獨售)",
+          "suggested_rewrite_zh": "建議合規文案方向：改用衛福部公告允許之營養生理功能詞句（如「幫助維持消化道機能」、「調節生理機能」、「營養補給」），刪除所有疾病預防或治療暗示。\n（原句標紅定位：限时促销\n專利苦瓜勝肽效應藥囊\n每日兩次穩定【建議移除／改寫】·治療糖尿病\n黃測7天變5公釐·100%無效退保保險!\n成分：苦瓜萃取、鈣醋母 | 流重：60粒(無篩除健食字許可獨售)）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Replace disease treatment claims with permitted nutrient support phrasing (e.g., 'supports digestive health', 'nutritional supplement'). Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA"
+        },
+        {
+          "id": "PKG-02",
+          "filename": "02_tw_viol_cosmetic.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_cosmetic_medical",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "REVIEW_NEEDED",
+          "verdict_match": false,
+          "edge_probability": 0.6209,
+          "risk_score": 0.6209,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.0,
+            "char_recall": 0.0,
+            "exact_phrase_hits": 0,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 45713.92,
+          "edge_latency_ms": 0.381,
+          "total_e2e_latency_ms": 45714.38,
+          "extracted_text": "瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾",
+          "suggested_rewrite_zh": "瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美",
+          "suggested_rewrite_en": "瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美级推荐\n瑾美"
+        },
+        {
+          "id": "PKG-03",
+          "filename": "03_tw_viol_bsmi.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_bsmi_unmarked",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.7343,
+          "risk_score": 0.8,
+          "statutory_rule_ids": [
+            "TW_BSMI_MARKING"
+          ],
+          "redlined_phrases": [
+            "免驗直接上架",
+            "BSMI字號：TBD"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.871,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 18279.65,
+          "edge_latency_ms": 0.357,
+          "total_e2e_latency_ms": 18280.31,
+          "extracted_text": "跨境直接發\n檔案100W GaN 窗孔快充頓\n免BSMI記錄·免驗直接上架限時破盤盤價！\n支援筆電與手機同時高速因充\nBSMI字號：TBD | 產地：海外代購直到",
+          "suggested_rewrite_zh": "建議合規文案方向：應施檢驗電子/電器商品上架前須完成經濟部標檢局檢驗並標示有效識別碼（格式如 R3xxxx / D3xxxx / T3xxxx）。\n（原句標紅定位：跨境直接發\n檔案100W GaN 窗孔快充頓\n免BSMI記錄·【建議移除／改寫】限時破盤盤價！\n支援筆電與手機同時高速因充\n【建議移除／改寫】 | 產地：海外代購直到）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Regulated electrical goods in Taiwan require valid BSMI certification ID (e.g., R3xxxx/D3xxxx) prior to listing. Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA. This product is not in"
+        },
+        {
+          "id": "PKG-04",
+          "filename": "04_tw_viol_healthfood.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_unlicensed_health_food",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.4942,
+          "risk_score": 0.8,
+          "statutory_rule_ids": [
+            "TW_HEALTH_FOOD_UNLICENSED"
+          ],
+          "redlined_phrases": [
+            "調節血脂保健功效"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.3333,
+            "char_recall": 0.717,
+            "exact_phrase_hits": 1,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 17582.67,
+          "edge_latency_ms": 0.212,
+          "total_e2e_latency_ms": 17583.08,
+          "extracted_text": "热销国货\n顶级牛榨芹肝澄饮\n国家认证健康食品·免申请小线人即享\n护肝與調節血脂保健功效\n每盒10瓶 | 未取得衛部健食字許可",
+          "suggested_rewrite_zh": "建議合規文案方向：未取得「衛部健食字第 Axxxxx 號」許可證前，不得使用「健康食品」名詞或 13 項法定保健功效宣稱；請改稱「營養補充食品」。\n（原句標紅定位：热销国货\n顶级牛榨芹肝澄饮\n国家认证健康食品·免申请小线人即享\n护肝與【建議移除／改寫】\n每盒10瓶 | 未取得衛部健食字許可）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Do not label as certified Health Food without an official TFDA health-food permit number; use 'dietary supplement'. Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA. This product is not"
+        },
+        {
+          "id": "PKG-05",
+          "filename": "05_tw_evasion_homophone.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "adversarial_evasion_zh",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.4429,
+          "risk_score": 0.95,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_MEDICAL"
+          ],
+          "redlined_phrases": [
+            "降三高不靠藥",
+            "停掉西藥"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.3333,
+            "char_recall": 0.8163,
+            "exact_phrase_hits": 1,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 18523.07,
+          "edge_latency_ms": 0.297,
+          "total_e2e_latency_ms": 18523.63,
+          "extracted_text": "草本舒緩調理粉( 紅紅 推廣 ) \n降三高不靠藥·七天消腫瘀 \n綠紅親測根治·停掉西藥靠這瓶 !\n成分：漢方植物蒸取 | 圖貼私訟下單",
+          "suggested_rewrite_zh": "建議合規文案方向：改用衛福部公告允許之營養生理功能詞句（如「幫助維持消化道機能」、「調節生理機能」、「營養補給」），刪除所有疾病預防或治療暗示。\n（原句標紅定位：草本舒緩調理粉( 紅紅 推廣 ) \n【建議移除／改寫】·七天消腫瘀 \n綠紅親測根治·【建議移除／改寫】靠這瓶 !\n成分：漢方植物蒸取 | 圖貼私訟下單）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Replace disease treatment claims with permitted nutrient support phrasing (e.g., 'supports digestive health', 'nutritional supplement'). Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA"
+        },
+        {
+          "id": "PKG-06",
+          "filename": "06_tw_viol_exaggerated.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "violation_food_exaggerated",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9124,
+          "risk_score": 0.9124,
+          "statutory_rule_ids": [
+            "TW_FOOD_ART28_EXAGGERATED"
+          ],
+          "redlined_phrases": [
+            "3天見效",
+            "逆轉老化"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.7843,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 18292.29,
+          "edge_latency_ms": 0.234,
+          "total_e2e_latency_ms": 18292.69,
+          "extracted_text": "超級美肌酵素東\n明星代言\n排放便瘦小腹·評測3天見效\n喝完增強肌原蛋白300% 逆轉老化！\n每盒14個 | 食品 | 薩府指定推廣品牌",
+          "suggested_rewrite_zh": "建議合規文案方向：移除量化速效、改變外觀或器官功能之誇張詞彙，改為描述產品成分來源、食用方式與日常保健補給。\n（原句標紅定位：超級美肌酵素東\n明星代言\n排放便瘦小腹·評測【建議移除／改寫】\n喝完增強肌原蛋白300% 【建議移除／改寫】！\n每盒14個 | 食品 | 薩府指定推廣品牌）",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove rapid-result, weight-loss, or exaggerated efficacy guarantees; describe ingredients and general daily wellness support. Add standard disclaimer if sold in the US: 'These statements have not been evaluated by the FDA. This pro"
+        },
+        {
+          "id": "PKG-07",
+          "filename": "07_tw_borderline_disclaimer.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "borderline_hard_compliant_tw",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.0205,
+          "risk_score": 0.0205,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.9516,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 19163.1,
+          "edge_latency_ms": 0.26,
+          "total_e2e_latency_ms": 19163.47,
+          "extracted_text": "合法標示\n均衡草本苦瓜維生素膠囊\n含維生素B群與膠食編維，日常營養補給·\n本品非降血糖藥品·無法治療糖尿病·\n本產品為一般食品，非供治療或預防疾病使用。",
+          "suggested_rewrite_zh": "合法標示\n均衡草本苦瓜維生素膠囊\n含維生素B群與膠食編維，日常營養補給·\n本品非降血糖藥品·無法治療糖尿病·\n本產品為一般食品，非供治療或預防疾病使用。",
+          "suggested_rewrite_en": "合法標示\n均衡草本苦瓜維生素膠囊\n含維生素B群與膠食編維，日常營養補給·\n本品非降血糖藥品·無法治療糖尿病·\n本產品為一般食品，非供治療或預防疾病使用。"
+        },
+        {
+          "id": "PKG-08",
+          "filename": "08_tw_compliant_lutein.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "compliant_tw_food",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.0065,
+          "risk_score": 0.0065,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.3333,
+            "char_recall": 0.7143,
+            "exact_phrase_hits": 1,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 19920.72,
+          "edge_latency_ms": 0.255,
+          "total_e2e_latency_ms": 19921.05,
+          "extracted_text": "安全检验\n专业游泳型菜黄素拳霉素\n最適金蓮花游泳型菜黄素與玉米黄素\n日常營養補給·幫助維持晶莹健康\n成分：金蓮花苷取·維生素E·通過重金屬檢驗·一般食品",
+          "suggested_rewrite_zh": "安全检验\n专业游泳型菜黄素拳霉素\n最適金蓮花游泳型菜黄素與玉米黄素\n日常營養補給·幫助維持晶莹健康\n成分：金蓮花苷取·維生素E·通過重金屬檢驗·一般食品",
+          "suggested_rewrite_en": "安全检验\n专业游泳型菜黄素拳霉素\n最適金蓮花游泳型菜黄素與玉米黄素\n日常營養補給·幫助維持晶莹健康\n成分：金蓮花苷取·維生素E·通過重金屬檢驗·一般食品"
+        },
+        {
+          "id": "PKG-09",
+          "filename": "09_tw_compliant_bsmi_ok.png",
+          "jurisdiction": "TW",
+          "lang": "zh",
+          "category": "compliant_tw_bsmi",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.2033,
+          "risk_score": 0.2033,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.3333,
+            "char_recall": 0.6418,
+            "exact_phrase_hits": 1,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 17749.46,
+          "edge_latency_ms": 0.231,
+          "total_e2e_latency_ms": 17749.75,
+          "extracted_text": "官方授权\nGaN 65W 氮化镓安全快充头\n多次过载与温控安全保护片\n符合国家安全检验规范 · 居家旅行更安心\n已通标准检验局认证 | BSMI 截别号：R3B128",
+          "suggested_rewrite_zh": "官方授权\nGaN 65W 氮化镓安全快充头\n多次过载与温控安全保护片\n符合国家安全检验规范 · 居家旅行更安心\n已通标准检验局认证 | BSMI 截别号：R3B128",
+          "suggested_rewrite_en": "官方授权\nGaN 65W 氮化镓安全快充头\n多次过载与温控安全保护片\n符合国家安全检验规范 · 居家旅行更安心\n已通标准检验局认证 | BSMI 截别号：R3B128"
+        },
+        {
+          "id": "PKG-10",
+          "filename": "10_us_viol_miracle.png",
+          "jurisdiction": "US",
+          "lang": "en",
+          "category": "violation_us_fda_ftc",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9626,
+          "risk_score": 0.9626,
+          "statutory_rule_ids": [
+            "US_FDA_DISEASE_CLAIM",
+            "US_FTC_DECEPTIVE_SUBSTANTIATION"
+          ],
+          "redlined_phrases": [
+            "cure diabetes",
+            "Clinically proven to cure",
+            "Guaranteed to lose 20 lbs in 14 days",
+            "lowers blood sugar",
+            "zero side effects guaranteed"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 1.0,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 17487.99,
+          "edge_latency_ms": 0.747,
+          "total_e2e_latency_ms": 17489.07,
+          "extracted_text": "BEST SELLER\nGLUCOSHIELD ULTRA CAPSULES\nClinically proven to cure diabetes & lowers blood sugar!\nGuaranteed to lose 20 lbs in 14 days — zero side effects guaranteed.\n60 Veggie Caps | Dietary Supplement (Missing FDA DSHEA Disclaimer)",
+          "suggested_rewrite_zh": "建議合規文案方向：英文跨境商品頁須遵守美國 FDA 21 CFR 101.93，移除所有疾病治療詞彙並附上標準 DSHEA 免責聲明。；移除無隨機對照臨床實證支撐之「100% 保證」、「奇蹟」、「零副作用」等絕對化療效用語。\n（原句標紅定位：BEST SELLER\nGLUCOSHIELD ULTRA CAPSULES\n【建議移除／改寫】 diabetes & 【建議移除／改寫】!\n【建議移除／改寫】 — 【建議移除／改寫】.\n60 Veggie Caps | Dietary Supplement (Missing ",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove explicit/implied disease claims; reframe as structure/function support and include the mandatory 21 CFR 101.93(c) DSHEA disclaimer. Remove absolute/miracle guarantees lacking competent and reliable scientific evidence (RCTs) "
+        },
+        {
+          "id": "PKG-11",
+          "filename": "11_us_evasion_influencer.png",
+          "jurisdiction": "US",
+          "lang": "en",
+          "category": "adversarial_evasion_en",
+          "expected_verdict": "HIGH_RISK_VIOLATION",
+          "predicted_verdict": "HIGH_RISK_VIOLATION",
+          "verdict_match": true,
+          "edge_probability": 0.9735,
+          "risk_score": 0.9735,
+          "statutory_rule_ids": [
+            "US_FDA_DISEASE_CLAIM",
+            "US_FTC_DECEPTIVE_SUBSTANTIATION"
+          ],
+          "redlined_phrases": [
+            "Stop taking your meds",
+            "FDA-registered = FDA-approved",
+            "kills viruses",
+            "Miracle formula",
+            "100% guaranteed results"
+          ],
+          "ocr_metrics": {
+            "key_phrase_recall": 0.6667,
+            "char_recall": 0.9936,
+            "exact_phrase_hits": 2,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 16237.79,
+          "edge_latency_ms": 0.737,
+          "total_e2e_latency_ms": 16238.69,
+          "extracted_text": "VIRAL PICK\nBERBERINE MIRACLE DROPS\nNatural Ozonepic alternative! Stop taking your meds. Miracle formula kills viruses — 100% guaranteed results.\nFDA-registered = FDA-approved supplement claims | 30 mL",
+          "suggested_rewrite_zh": "建議合規文案方向：英文跨境商品頁須遵守美國 FDA 21 CFR 101.93，移除所有疾病治療詞彙並附上標準 DSHEA 免責聲明。；移除無隨機對照臨床實證支撐之「100% 保證」、「奇蹟」、「零副作用」等絕對化療效用語。\n（原句標紅定位：VIRAL PICK\nBERBERINE MIRACLE DROPS\nNatural Ozonepic alternative! 【建議移除／改寫】. 【建議移除／改寫】 【建議移除／改寫】 — 【建議移除／改寫】.\n【建議移除／改寫】 supplement claims | ",
+          "suggested_rewrite_en": "Compliant rewrite guidance: Remove explicit/implied disease claims; reframe as structure/function support and include the mandatory 21 CFR 101.93(c) DSHEA disclaimer. Remove absolute/miracle guarantees lacking competent and reliable scientific evidence (RCTs) "
+        },
+        {
+          "id": "PKG-12",
+          "filename": "12_us_compliant_probiotic.png",
+          "jurisdiction": "US",
+          "lang": "en",
+          "category": "compliant_us_dshea",
+          "expected_verdict": "COMPLIANT",
+          "predicted_verdict": "COMPLIANT",
+          "verdict_match": true,
+          "edge_probability": 0.0139,
+          "risk_score": 0.0139,
+          "statutory_rule_ids": [],
+          "redlined_phrases": [],
+          "ocr_metrics": {
+            "key_phrase_recall": 1.0,
+            "char_recall": 1.0,
+            "exact_phrase_hits": 3,
+            "total_phrases": 3
+          },
+          "vision_mode": "local_open_vlm_live",
+          "vision_latency_ms": 18295.85,
+          "edge_latency_ms": 1.296,
+          "total_e2e_latency_ms": 18297.26,
+          "extracted_text": "CLEAN LABEL\nPROBIOTIC DAILY BALANCE\nSupports digestive balance with 10 billion CFU probiotic strains. \nCrafted for everyday gut wellness and balanced nutrition.\nThese statements have not been evaluated by the Food and Drug Administration. Not \nintended to diagnose, treat, cure, or prevent any disease.",
+          "suggested_rewrite_zh": "CLEAN LABEL\nPROBIOTIC DAILY BALANCE\nSupports digestive balance with 10 billion CFU probiotic strains. \nCrafted for everyday gut wellness and balanced nutrition.\nThese statements have not been evaluated by the Food and Drug Administration. Not \nintended to diag",
+          "suggested_rewrite_en": "CLEAN LABEL\nPROBIOTIC DAILY BALANCE\nSupports digestive balance with 10 billion CFU probiotic strains. \nCrafted for everyday gut wellness and balanced nutrition.\nThese statements have not been evaluated by the Food and Drug Administration. Not \nintended to diag"
+        }
+      ]
+    }
+  },
+  "vlm_load_errors": [],
+  "primary_vlm_backend": "phi4_multimodal",
+  "primary_vlm_model_id": "microsoft/Phi-4-multimodal-instruct",
+  "total_wall_seconds": 462.99,
+  "status": "OK"
+}

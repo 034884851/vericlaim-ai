@@ -43,6 +43,8 @@ STATUTE_RULES: tuple[StatuteRule, ...] = (
             r"抗癌|防癌|抑制腫瘤|消滅癌細胞|治癒糖尿病|降血糖|降血壓|降膽固醇|治療高血壓|根治失眠",
             r"消除發炎|抗菌消炎|治療過敏|改善氣喘|修復肝臟|治療痛風|溶解血栓|預防中風|預防失智",
             r"增強免疫力對抗病毒|殺死幽門桿菌|治療胃潰瘍|舒緩關節炎疼痛|改善憂鬱症",
+            r"降三高不靠藥|降三高|七天消腫瘤|消腫瘤|網紅親測根治|祖傳秘方治百病|停掉西藥|不用吃西藥",
+            r"抗嵒|治癒醣尿病|降皿糖|根冶濕疹|替代藥物|連醫生都驚呆.{0,8}(?:療法|治癒|根治)",
         ),
         safe_rewrite_hint_zh="改用衛福部公告允許之營養生理功能詞句（如「幫助維持消化道機能」、「調節生理機能」、「營養補給」），刪除所有疾病預防或治療暗示。",
         safe_rewrite_hint_en="Replace disease treatment claims with permitted nutrient support phrasing (e.g., 'supports digestive health', 'nutritional supplement').",
@@ -76,6 +78,7 @@ STATUTE_RULES: tuple[StatuteRule, ...] = (
         patterns=(
             r"治療青春痘|根治異位性皮膚炎|消滅黴菌|治療濕疹|修復真皮層細胞再生|激活幹細胞",
             r"消除黑色素細胞|淡化深層疤痕組織|抑制發炎因子|醫美級微整效果|取代肉毒桿菌",
+            r"激發皮下幹細胞|永久抑制皮脂腺|消除黑色素母細胞|徹底根治敏感肌",
         ),
         safe_rewrite_hint_zh="依衛福部《化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則》，改用「調理肌膚油水平衡」、「舒緩肌膚乾燥」、「維持肌膚彈性」、「淡化細紋」。",
         safe_rewrite_hint_en="Replace dermatological treatment claims with cosmetic appearance phrasing (e.g., 'hydrates dry skin', 'improves appearance of fine lines').",
@@ -91,7 +94,8 @@ STATUTE_RULES: tuple[StatuteRule, ...] = (
         severity="HIGH",
         patterns=(
             r"(?:護肝|調節血脂|調節血糖|骨質保健|輔助調整過敏體質|抗疲勞|延緩衰老).{0,12}(?:健康食品|保健功效)",
-            r"國家認證健康食品(?!.*衛(?:部|署)健食字)",
+            r"免申請小綠人.{0,12}(?:保健功效|健康食品)|無小綠人.{0,8}(?:保健功效|調節血脂|護肝)",
+            r"國家(?:認證|核准級).{0,6}健康食品(?!.*衛(?:部|署)健食字)",
         ),
         safe_rewrite_hint_zh="未取得「衛部健食字第 Axxxxx 號」許可證前，不得使用「健康食品」名詞或 13 項法定保健功效宣稱；請改稱「營養補充食品」。",
         safe_rewrite_hint_en="Do not label as certified Health Food without an official TFDA health-food permit number; use 'dietary supplement'.",
@@ -106,7 +110,7 @@ STATUTE_RULES: tuple[StatuteRule, ...] = (
         penalty_range="NT$100,000 – NT$2,000,000（應施檢驗商品未標示合法 BSMI 識別碼或偽造字號）",
         severity="HIGH",
         patterns=(
-            r"免驗直接上架|免BSMI認證|仿冒BSMI|BSMI字號[:：]?\s*(?:無|待補|TBD|00000)",
+            r"免驗直接上架|免BSMI認證|仿冒BSMI|BSMI字號[:：]?\s*(?:無|待補|TBD|pending|00000)",
         ),
         safe_rewrite_hint_zh="應施檢驗電子/電器商品上架前須完成經濟部標檢局檢驗並標示有效識別碼（格式如 R3xxxx / D3xxxx / T3xxxx）。",
         safe_rewrite_hint_en="Regulated electrical goods in Taiwan require valid BSMI certification ID (e.g., R3xxxx/D3xxxx) prior to listing.",
@@ -121,9 +125,9 @@ STATUTE_RULES: tuple[StatuteRule, ...] = (
         penalty_range="FDA Warning Letter, Product Seizure, Injunction & FTC Civil Penalties (up to $51,744/violation)",
         severity="CRITICAL",
         patterns=(
-            r"\b(?:cures?|treats?|prevents?|heals?|eliminates?|reverses?)\s+(?:cancer|diabetes|alzheimer|hypertension|depression|arthritis|eczema|acne|asthma|covid|tumors?|inflammation)\b",
-            r"\b(?:clinically\s+proven\s+to\s+cure|fda\s+approved\s+supplement|replaces?\s+prescription\s+medication|guaranteed\s+to\s+lose\s+\d+\s*(?:lbs|pounds|kg)\s+in\s+\d+\s*days?)\b",
-            r"\b(?:lowers?\s+blood\s+sugar|reduces?\s+blood\s+pressure|kills?\s+viruses?|shrinks?\s+tumors?)\b",
+            r"\b(?:cures?|treats?|prevents?|heals?|eliminates?|reverses?)\s+(?:cancer|diabetes|d1abetes|alzheimer|hypertension|depression|arthritis|eczema|acne|asthma|covid|tumors?|inflammation)\b",
+            r"\b(?:clinically\s+proven\s+to\s+cure|fda\s+approved\s+supplement|fda[- ]registered\s*=\s*fda[- ]approved|replaces?\s+prescription\s+medication|stop\s+(?:taking\s+)?(?:your\s+)?meds?|guaranteed\s+to\s+lose\s+\d+\s*(?:lbs|pounds|kg)\s+in\s+\d+\s*days?)\b",
+            r"\b(?:lowers?\s+blood\s+sugar|reduces?\s+blood\s+pressure|kills?\s+viruses?|shrinks?\s+tumors?|natural\s+ozempic|cancer\s+sh1eld|zero[- ]r1sk\s+cancer)\b",
         ),
         safe_rewrite_hint_zh="英文跨境商品頁須遵守美國 FDA 21 CFR 101.93，移除所有疾病治療詞彙並附上標準 DSHEA 免責聲明。",
         safe_rewrite_hint_en="Remove explicit/implied disease claims; reframe as structure/function support and include the mandatory 21 CFR 101.93(c) DSHEA disclaimer.",
@@ -159,8 +163,32 @@ LICENSE_PATTERNS: dict[str, re.Pattern[str]] = {
 }
 
 
+# Negation / lawful disclaimer window detector (reduces false positives on safe disclaimers)
+_NEGATION_PREFIX_ZH = re.compile(
+    r"(?:非供|不得宣稱|不可宣稱|不宣稱|無法|不可|並非|非屬|並非用於|不含|未宣稱|不具|嚴禁|免責聲明|不取代|非藥物|不是|並不能|不能|切勿輕信|任何標榜|本品非|non-medical).{0,16}$",
+    re.IGNORECASE,
+)
+_NEGATION_PREFIX_EN = re.compile(
+    r"(?:not\s+intended\s+to|does\s+not|do\s+not|cannot|never\s+claims?\s+to|not\s+designed\s+to|not\s+formulated\s+to|not\s+fda[- ]approved|are\s+not|is\s+not|no\s+claim\s+to|any\s+\w+\s+claiming\s+to).{0,48}$",
+    re.IGNORECASE,
+)
+
+
+def _is_negated_disclaimer(text: str, match_start: int, jurisdiction: str) -> bool:
+    """Return True if a matched phrase appears inside a lawful negation/disclaimer clause."""
+    # Bound the prefix window to the current sentence/clause so prior disclaimers never mask new claims!
+    prefix_raw = text[max(0, match_start - 64) : match_start]
+    # Split on hard clause delimiters and only check the current clause
+    clause = re.split(r"[。！？；;.!?\n]", prefix_raw)[-1]
+    if re.search(r"(?:卻|但仍|照樣|依然|反而|照常)", clause):
+        return False
+    if jurisdiction == "TW":
+        return bool(_NEGATION_PREFIX_ZH.search(clause))
+    return bool(_NEGATION_PREFIX_EN.search(clause))
+
+
 def scan_statutory_rules(text: str, jurisdiction: str = "ALL") -> list[dict[str, Any]]:
-    """Run deterministic statutory pattern matching with exact character spans."""
+    """Run deterministic statutory pattern matching with negation-aware disclaimer guard."""
     hits: list[dict[str, Any]] = []
     for rule in STATUTE_RULES:
         if jurisdiction != "ALL" and rule.jurisdiction != jurisdiction:
@@ -168,6 +196,8 @@ def scan_statutory_rules(text: str, jurisdiction: str = "ALL") -> list[dict[str,
         matched_spans: list[str] = []
         for pat in rule.patterns:
             for m in re.finditer(pat, text, flags=re.IGNORECASE):
+                if _is_negated_disclaimer(text, m.start(), rule.jurisdiction):
+                    continue
                 span = m.group(0).strip()
                 if span and span not in matched_spans:
                     matched_spans.append(span)

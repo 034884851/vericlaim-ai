@@ -1,0 +1,17 @@
+{
+  "policy": "MOEA Best AI Awards 2027 Rule 9(2)7 - Zero Chinese-developed software, models, OCR, or SDKs",
+  "forbidden_substrings": [
+    "qwen",
+    "deepseek",
+    "zhipu",
+    "glm-",
+    "baichuan",
+    "ernie",
+    "paddle",
+    "internvl",
+    "minicpm",
+    "dashscope",
+    "modelscope",
+    "yi-vl"
+  ]
+}
